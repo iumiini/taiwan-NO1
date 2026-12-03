@@ -2,27 +2,27 @@
   "schema_version": "0.1.0",
   "generation": 1,
   "season": "2026-S4",
-  "market_date": "2026-11-27",
-  "generated_at": "2026-11-28T03:59:26+08:00",
-  "next_settlement_at": "2026-11-28T19:00:00+08:00",
+  "market_date": "2026-12-03",
+  "generated_at": "2026-12-03T21:26:05+08:00",
+  "next_settlement_at": "2026-12-04T19:00:00+08:00",
   "files": {
     "species": {
       "path": "species.json",
-      "sha256": "c853465254729c123fec0ede368b8e79aba278a1ac2b0c6d7e3579456623ded3",
-      "bytes": 87646,
-      "updated_at": "2026-11-28T03:59:26.567787+08:00"
+      "sha256": "bfaebc7ebe32500e0f1902fbc6c3a1eee85a495cef7d578e015465e7466b5688",
+      "bytes": 87634,
+      "updated_at": "2026-12-03T21:26:05.773275+08:00"
     },
     "daily": {
-      "path": "daily/2026-11-27.json",
-      "sha256": "683710ed3190a77c7c732787fc3ca958ca1097c8745e8d3139d01f62b6253685",
-      "bytes": 67917,
-      "updated_at": "2026-11-28T03:59:26.571046+08:00"
+      "path": "daily/2026-12-03.json",
+      "sha256": "8700bff1501e9c90872532a67d1a928a09302a53c3535c7a85b961dc5f629188",
+      "bytes": 69987,
+      "updated_at": "2026-12-03T21:26:05.775861+08:00"
     },
     "balance": {
       "path": "balance.json",
       "sha256": "e9b08c7728ab5a79e5b44210afebea60224ef4c82a5874b1800baa18e54815bf",
       "bytes": 4493,
-      "updated_at": "2026-11-28T03:59:26.571635+08:00"
+      "updated_at": "2026-12-03T21:26:05.776156+08:00"
     }
   },
   "pipeline": {
@@ -30,7 +30,7 @@
       {
         "name": "fugle-snapshot-tse",
         "endpoint": "/snapshot/quotes/TSE",
-        "record_count": 1554
+        "record_count": 1555
       },
       {
         "name": "twse-company-profile",
@@ -40,7 +40,7 @@
       {
         "name": "twse-bwibbu-d",
         "endpoint": "/rwd/zh/afterTrading/BWIBBU_d",
-        "record_count": 1088
+        "record_count": 1087
       },
       {
         "name": "twse-mi-index",
@@ -55,7 +55,7 @@
       {
         "name": "twse-turnover",
         "endpoint": "/exchangeReport/FMSRFK_ALL",
-        "record_count": 37147
+        "record_count": 38380
       },
       {
         "name": "twse-fundamentals-cache",
@@ -67,9 +67,6 @@
         "endpoint": "/stock/intraday/ticker",
         "record_count": 50
       }
-    ],
-    "warnings": [
-      "5 檔沿用較舊季別（最新期 115Q3 尚未公布）"
     ]
   }
 }
