@@ -2,27 +2,27 @@
   "schema_version": "0.1.0",
   "generation": 1,
   "season": "2026-S4",
-  "market_date": "2026-12-03",
-  "generated_at": "2026-12-03T21:26:05+08:00",
-  "next_settlement_at": "2026-12-04T19:00:00+08:00",
+  "market_date": "2026-12-04",
+  "generated_at": "2026-12-05T03:45:50+08:00",
+  "next_settlement_at": "2026-12-05T19:00:00+08:00",
   "files": {
     "species": {
       "path": "species.json",
-      "sha256": "bfaebc7ebe32500e0f1902fbc6c3a1eee85a495cef7d578e015465e7466b5688",
-      "bytes": 87634,
-      "updated_at": "2026-12-03T21:26:05.773275+08:00"
+      "sha256": "52988f034defab06839a837c399d1064b6c020fb75be14c7b66c8800b1a9d5cc",
+      "bytes": 87635,
+      "updated_at": "2026-12-05T03:45:50.548138+08:00"
     },
     "daily": {
-      "path": "daily/2026-12-03.json",
-      "sha256": "8700bff1501e9c90872532a67d1a928a09302a53c3535c7a85b961dc5f629188",
-      "bytes": 69987,
-      "updated_at": "2026-12-03T21:26:05.775861+08:00"
+      "path": "daily/2026-12-04.json",
+      "sha256": "32715dcd67bd551bc420390ced3ed9c2ed9ecd99fc399a9aa6e06a91cbebe104",
+      "bytes": 68691,
+      "updated_at": "2026-12-05T03:45:50.551584+08:00"
     },
     "balance": {
       "path": "balance.json",
       "sha256": "e9b08c7728ab5a79e5b44210afebea60224ef4c82a5874b1800baa18e54815bf",
       "bytes": 4493,
-      "updated_at": "2026-12-03T21:26:05.776156+08:00"
+      "updated_at": "2026-12-05T03:45:50.551989+08:00"
     }
   },
   "pipeline": {
@@ -30,7 +30,7 @@
       {
         "name": "fugle-snapshot-tse",
         "endpoint": "/snapshot/quotes/TSE",
-        "record_count": 1555
+        "record_count": 1554
       },
       {
         "name": "twse-company-profile",
