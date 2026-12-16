@@ -2,7 +2,7 @@
   "schema_version": "0.1.0",
   "generation": 1,
   "season": "2026-S4",
-  "stats_as_of": "2026-12-11",
+  "stats_as_of": "2026-12-16",
   "fiscal_period": "2026Q3",
   "species": [
     {
@@ -66,14 +66,14 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 52124053589700,
+        "market_cap": 52383377239400,
         "shares_outstanding": 25932364970.0,
         "revenue_monthly": 561906541000.0,
         "revenue_yoy": 63.53,
         "eps": 78.75,
         "debt_ratio": 29.94,
         "turnover_ratio": 4.28,
-        "volatility_60d": 40.78,
+        "volatility_60d": 41.31,
         "book_value_per_share": 269.85
       }
     },
@@ -86,12 +86,12 @@
       "rarity_rank": 2,
       "bst": 540,
       "base_stats": {
-        "hp": 117,
-        "atk": 117,
-        "matk": 58,
-        "def": 88,
-        "mdef": 58,
-        "spd": 102
+        "hp": 122,
+        "atk": 108,
+        "matk": 68,
+        "def": 94,
+        "mdef": 54,
+        "spd": 94
       },
       "growth_group": "slow",
       "move_pool": [
@@ -138,14 +138,14 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 5593159815895,
+        "market_cap": 5633282913570,
         "shares_outstanding": 1604923907.0,
         "revenue_monthly": 71505078000.0,
         "revenue_yoy": 52.48,
         "eps": 47.94,
         "debt_ratio": 50.94,
         "turnover_ratio": 19.64,
-        "volatility_60d": 77.46,
+        "volatility_60d": 77.95,
         "book_value_per_share": 291.41
       }
     },
@@ -158,12 +158,12 @@
       "rarity_rank": 3,
       "bst": 540,
       "base_stats": {
-        "hp": 164,
-        "atk": 82,
-        "matk": 66,
-        "def": 65,
-        "mdef": 98,
-        "spd": 65
+        "hp": 159,
+        "atk": 79,
+        "matk": 79,
+        "def": 64,
+        "mdef": 95,
+        "spd": 64
       },
       "growth_group": "slow",
       "move_pool": [
@@ -210,14 +210,14 @@
       },
       "industry": "其他電子業",
       "source_metrics": {
-        "market_cap": 2899603778382,
+        "market_cap": 2984058257364,
         "shares_outstanding": 14075746497.0,
         "revenue_monthly": 1260797140000.0,
         "revenue_yoy": 49.33,
         "eps": 13.35,
         "debt_ratio": 64.44,
         "turnover_ratio": 8.14,
-        "volatility_60d": 46.63,
+        "volatility_60d": 47.22,
         "book_value_per_share": 140.66
       }
     },
@@ -230,12 +230,12 @@
       "rarity_rank": 4,
       "bst": 540,
       "base_stats": {
-        "hp": 139,
-        "atk": 108,
-        "matk": 46,
-        "def": 93,
-        "mdef": 62,
-        "spd": 92
+        "hp": 131,
+        "atk": 102,
+        "matk": 59,
+        "def": 88,
+        "mdef": 58,
+        "spd": 102
       },
       "growth_group": "slow",
       "move_pool": [
@@ -282,14 +282,14 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 2480653879195,
+        "market_cap": 2522214572459,
         "shares_outstanding": 2597543329.0,
         "revenue_monthly": 71958955000.0,
         "revenue_yoy": 42.37,
         "eps": 26.64,
         "debt_ratio": 54.0,
         "turnover_ratio": 17.36,
-        "volatility_60d": 82.98,
+        "volatility_60d": 83.46,
         "book_value_per_share": 122.5
       }
     },
@@ -303,8 +303,8 @@
       "bst": 500,
       "base_stats": {
         "hp": 129,
-        "atk": 86,
-        "matk": 71,
+        "atk": 71,
+        "matk": 86,
         "def": 71,
         "mdef": 57,
         "spd": 86
@@ -354,15 +354,84 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 2199163729070,
+        "market_cap": 2208139907556,
         "shares_outstanding": 4488089243.0,
         "revenue_monthly": 95029729000.0,
         "revenue_yoy": 61.56,
         "eps": 14.17,
         "debt_ratio": 63.53,
         "turnover_ratio": 13.28,
-        "volatility_60d": 76.74,
+        "volatility_60d": 77.16,
         "book_value_per_share": 95.76
+      }
+    },
+    {
+      "symbol": "2881",
+      "name": "富邦金",
+      "generation": 1,
+      "element": "steel",
+      "rarity": "epic",
+      "rarity_rank": 6,
+      "bst": 500,
+      "base_stats": {
+        "hp": 111,
+        "atk": 93,
+        "matk": 111,
+        "def": 56,
+        "mdef": 111,
+        "spd": 18
+      },
+      "growth_group": "medium",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "steel"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "steel"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#90A4AE",
+        "sprite": null
+      },
+      "source_metrics": {
+        "market_cap": 1715902206620,
+        "shares_outstanding": 14007364952.0,
+        "eps": 8.8,
+        "debt_ratio": 90.3,
+        "turnover_ratio": 4.22,
+        "volatility_60d": 46.67,
+        "book_value_per_share": 85.91
       }
     },
     {
@@ -371,7 +440,7 @@
       "generation": 1,
       "element": "earth",
       "rarity": "epic",
-      "rarity_rank": 6,
+      "rarity_rank": 7,
       "bst": 500,
       "base_stats": {
         "hp": 97,
@@ -426,225 +495,15 @@
       },
       "industry": "塑膠工業",
       "source_metrics": {
-        "market_cap": 1764607803552,
+        "market_cap": 1554441031444,
         "shares_outstanding": 7930821589.0,
         "revenue_monthly": 38133516000.0,
         "revenue_yoy": 80.46,
         "eps": 10.07,
         "debt_ratio": 29.14,
         "turnover_ratio": 25.97,
-        "volatility_60d": 99.0,
+        "volatility_60d": 102.0,
         "book_value_per_share": 67.22
-      }
-    },
-    {
-      "symbol": "2881",
-      "name": "富邦金",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "epic",
-      "rarity_rank": 7,
-      "bst": 500,
-      "base_stats": {
-        "hp": 107,
-        "atk": 89,
-        "matk": 107,
-        "def": 54,
-        "mdef": 125,
-        "spd": 18
-      },
-      "growth_group": "medium",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "source_metrics": {
-        "market_cap": 1659872746812,
-        "shares_outstanding": 14007364952.0,
-        "eps": 8.8,
-        "debt_ratio": 90.3,
-        "turnover_ratio": 4.22,
-        "volatility_60d": 46.3,
-        "book_value_per_share": 85.91
-      }
-    },
-    {
-      "symbol": "2882",
-      "name": "國泰金",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "epic",
-      "rarity_rank": 8,
-      "bst": 500,
-      "base_stats": {
-        "hp": 103,
-        "atk": 69,
-        "matk": 103,
-        "def": 35,
-        "mdef": 155,
-        "spd": 35
-      },
-      "growth_group": "medium",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "source_metrics": {
-        "market_cap": 1365703462917,
-        "shares_outstanding": 14669210128.0,
-        "eps": 6.94,
-        "debt_ratio": 92.32,
-        "turnover_ratio": 5.75,
-        "volatility_60d": 43.18,
-        "book_value_per_share": 70.28
-      }
-    },
-    {
-      "symbol": "2412",
-      "name": "中華電",
-      "generation": 1,
-      "element": "psychic",
-      "rarity": "epic",
-      "rarity_rank": 9,
-      "bst": 500,
-      "base_stats": {
-        "hp": 83,
-        "atk": 50,
-        "matk": 33,
-        "def": 134,
-        "mdef": 133,
-        "spd": 67
-      },
-      "growth_group": "medium",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "psychic"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "psychic"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "psychic"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "psychic"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#BA68C8",
-        "sprite": null
-      },
-      "industry": "通信網路業",
-      "source_metrics": {
-        "market_cap": 1307129742832,
-        "shares_outstanding": 7757446545.0,
-        "revenue_monthly": 23344071000.0,
-        "revenue_yoy": 8.81,
-        "eps": 4.25,
-        "debt_ratio": 25.14,
-        "turnover_ratio": 7.69,
-        "volatility_60d": 17.26,
-        "book_value_per_share": 48.75
       }
     },
     {
@@ -653,15 +512,15 @@
       "generation": 1,
       "element": "fire",
       "rarity": "epic",
-      "rarity_rank": 10,
+      "rarity_rank": 8,
       "bst": 500,
       "base_stats": {
-        "hp": 73,
-        "atk": 122,
-        "matk": 122,
-        "def": 61,
-        "mdef": 24,
-        "spd": 98
+        "hp": 82,
+        "atk": 116,
+        "matk": 116,
+        "def": 58,
+        "mdef": 23,
+        "spd": 105
       },
       "growth_group": "medium",
       "move_pool": [
@@ -708,32 +567,32 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 1286372799260,
+        "market_cap": 1352662205350,
         "shares_outstanding": 358321114.0,
         "revenue_monthly": 26512098000.0,
         "revenue_yoy": 226.14,
         "eps": 82.92,
         "debt_ratio": 62.09,
         "turnover_ratio": 29.32,
-        "volatility_60d": 92.0,
+        "volatility_60d": 92.99,
         "book_value_per_share": 205.03
       }
     },
     {
-      "symbol": "2891",
-      "name": "中信金",
+      "symbol": "2412",
+      "name": "中華電",
       "generation": 1,
-      "element": "steel",
+      "element": "psychic",
       "rarity": "epic",
-      "rarity_rank": 11,
+      "rarity_rank": 9,
       "bst": 500,
       "base_stats": {
-        "hp": 107,
-        "atk": 54,
-        "matk": 107,
-        "def": 36,
-        "mdef": 143,
-        "spd": 53
+        "hp": 91,
+        "atk": 46,
+        "matk": 45,
+        "def": 136,
+        "mdef": 121,
+        "spd": 61
       },
       "growth_group": "medium",
       "move_pool": [
@@ -744,7 +603,7 @@
           "pp": 15,
           "learn_level": 1,
           "category": "physical",
-          "element": "steel"
+          "element": "psychic"
         },
         {
           "id": "gap_up",
@@ -753,7 +612,7 @@
           "pp": 10,
           "learn_level": 1,
           "category": "magical",
-          "element": "steel"
+          "element": "psychic"
         },
         {
           "id": "long_red_engulfing",
@@ -762,7 +621,7 @@
           "pp": 10,
           "learn_level": 15,
           "category": "physical",
-          "element": "steel"
+          "element": "psychic"
         },
         {
           "id": "long_black_engulfing",
@@ -771,21 +630,96 @@
           "pp": 10,
           "learn_level": 22,
           "category": "physical",
-          "element": "steel"
+          "element": "psychic"
         }
       ],
       "art": {
-        "placeholder_color": "#90A4AE",
+        "placeholder_color": "#BA68C8",
         "sprite": null
       },
+      "industry": "通信網路業",
       "source_metrics": {
-        "market_cap": 1121528169942,
-        "shares_outstanding": 19675932806.0,
-        "eps": 3.18,
-        "debt_ratio": 92.67,
-        "turnover_ratio": 6.54,
-        "volatility_60d": 44.52,
-        "book_value_per_share": 36.15
+        "market_cap": 1345916975558,
+        "shares_outstanding": 7757446545.0,
+        "revenue_monthly": 23344071000.0,
+        "revenue_yoy": 8.81,
+        "eps": 4.25,
+        "debt_ratio": 25.14,
+        "turnover_ratio": 7.69,
+        "volatility_60d": 17.47,
+        "book_value_per_share": 48.75
+      }
+    },
+    {
+      "symbol": "2882",
+      "name": "國泰金",
+      "generation": 1,
+      "element": "gold",
+      "rarity": "epic",
+      "rarity_rank": 10,
+      "bst": 500,
+      "base_stats": {
+        "hp": 114,
+        "atk": 91,
+        "matk": 23,
+        "def": 45,
+        "mdef": 182,
+        "spd": 45
+      },
+      "growth_group": "medium",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "gold"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "gold"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#FFD54F",
+        "sprite": null
+      },
+      "industry": "金融保險業",
+      "source_metrics": {
+        "market_cap": 1331964279622,
+        "shares_outstanding": 14669210128.0,
+        "revenue_monthly": 15341745000.0,
+        "revenue_yoy": -73.85,
+        "eps": 6.94,
+        "debt_ratio": 92.32,
+        "turnover_ratio": 5.75,
+        "volatility_60d": 42.89,
+        "book_value_per_share": 70.28
       }
     },
     {
@@ -793,16 +727,16 @@
       "name": "廣達",
       "generation": 1,
       "element": "steel",
-      "rarity": "rare",
-      "rarity_rank": 12,
-      "bst": 460,
+      "rarity": "epic",
+      "rarity_rank": 11,
+      "bst": 500,
       "base_stats": {
-        "hp": 109,
-        "atk": 77,
-        "matk": 88,
-        "def": 33,
-        "mdef": 98,
-        "spd": 55
+        "hp": 119,
+        "atk": 83,
+        "matk": 95,
+        "def": 36,
+        "mdef": 107,
+        "spd": 60
       },
       "growth_group": "medium",
       "move_pool": [
@@ -849,15 +783,87 @@
       },
       "industry": "電腦及週邊設備業",
       "source_metrics": {
-        "market_cap": 1074144573468,
+        "market_cap": 1084413642048,
         "shares_outstanding": 4107627432.0,
         "revenue_monthly": 370243708000.0,
         "revenue_yoy": 91.89,
         "eps": 20.03,
         "debt_ratio": 84.54,
         "turnover_ratio": 9.18,
-        "volatility_60d": 42.06,
+        "volatility_60d": 42.35,
         "book_value_per_share": 83.95
+      }
+    },
+    {
+      "symbol": "2891",
+      "name": "中信金",
+      "generation": 1,
+      "element": "gold",
+      "rarity": "rare",
+      "rarity_rank": 12,
+      "bst": 460,
+      "base_stats": {
+        "hp": 104,
+        "atk": 63,
+        "matk": 21,
+        "def": 42,
+        "mdef": 167,
+        "spd": 63
+      },
+      "growth_group": "medium",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "gold"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "gold"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#FFD54F",
+        "sprite": null
+      },
+      "industry": "金融保險業",
+      "source_metrics": {
+        "market_cap": 1074305931208,
+        "shares_outstanding": 19675932806.0,
+        "revenue_monthly": 16380867000.0,
+        "revenue_yoy": -37.85,
+        "eps": 3.18,
+        "debt_ratio": 92.67,
+        "turnover_ratio": 6.54,
+        "volatility_60d": 44.35,
+        "book_value_per_share": 36.15
       }
     },
     {
@@ -869,12 +875,12 @@
       "rarity_rank": 13,
       "bst": 460,
       "base_stats": {
-        "hp": 70,
-        "atk": 56,
-        "matk": 28,
-        "def": 111,
-        "mdef": 84,
-        "spd": 111
+        "hp": 79,
+        "atk": 53,
+        "matk": 39,
+        "def": 105,
+        "mdef": 79,
+        "spd": 105
       },
       "growth_group": "medium",
       "move_pool": [
@@ -921,14 +927,14 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 1048298008032,
+        "market_cap": 1038242391648,
         "shares_outstanding": 12569520480.0,
         "revenue_monthly": 24949570000.0,
         "revenue_yoy": 17.5,
         "eps": 6.0,
         "debt_ratio": 30.32,
         "turnover_ratio": 25.78,
-        "volatility_60d": 67.98,
+        "volatility_60d": 68.19,
         "book_value_per_share": 37.55
       }
     },
@@ -941,8 +947,8 @@
       "rarity_rank": 14,
       "bst": 460,
       "base_stats": {
-        "hp": 68,
-        "atk": 88,
+        "hp": 78,
+        "atk": 78,
         "matk": 98,
         "def": 98,
         "mdef": 20,
@@ -993,14 +999,14 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 1045412385882,
+        "market_cap": 1035061768200,
         "shares_outstanding": 3450205894.0,
         "revenue_monthly": 47328491000.0,
         "revenue_yoy": 365.43,
         "eps": 49.28,
         "debt_ratio": 19.41,
         "turnover_ratio": 33.49,
-        "volatility_60d": 86.53,
+        "volatility_60d": 87.6,
         "book_value_per_share": 118.99
       }
     },
@@ -1013,12 +1019,12 @@
       "rarity_rank": 15,
       "bst": 460,
       "base_stats": {
-        "hp": 56,
-        "atk": 97,
-        "matk": 84,
-        "def": 84,
-        "mdef": 14,
-        "spd": 125
+        "hp": 68,
+        "atk": 81,
+        "matk": 95,
+        "def": 81,
+        "mdef": 13,
+        "spd": 122
       },
       "growth_group": "medium",
       "move_pool": [
@@ -1065,87 +1071,15 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 992899422464,
+        "market_cap": 981392309952,
         "shares_outstanding": 1643873216.0,
         "revenue_monthly": 19751418000.0,
         "revenue_yoy": 71.14,
         "eps": 17.85,
         "debt_ratio": 54.46,
         "turnover_ratio": 38.52,
-        "volatility_60d": 95.0,
+        "volatility_60d": 96.69,
         "book_value_per_share": 108.24
-      }
-    },
-    {
-      "symbol": "3017",
-      "name": "奇鋐",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "rare",
-      "rarity_rank": 16,
-      "bst": 460,
-      "base_stats": {
-        "hp": 74,
-        "atk": 134,
-        "matk": 44,
-        "def": 59,
-        "mdef": 30,
-        "spd": 119
-      },
-      "growth_group": "medium",
-      "move_pool": [
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "upper_shadow_thrust",
-          "name": "上影線突刺",
-          "power": 70,
-          "pp": 15,
-          "learn_level": 8,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "lower_shadow_probe",
-          "name": "下影線試探",
-          "power": 65,
-          "pp": 20,
-          "learn_level": 18,
-          "category": "magical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "industry": "電腦及週邊設備業",
-      "source_metrics": {
-        "market_cap": 901383616995,
-        "shares_outstanding": 394478607.0,
-        "revenue_monthly": 24130820000.0,
-        "revenue_yoy": 38.82,
-        "eps": 73.86,
-        "debt_ratio": 67.62,
-        "turnover_ratio": 21.38,
-        "volatility_60d": 94.96,
-        "book_value_per_share": 170.53
       }
     },
     {
@@ -1154,14 +1088,14 @@
       "generation": 1,
       "element": "steel",
       "rarity": "rare",
-      "rarity_rank": 17,
+      "rarity_rank": 16,
       "bst": 460,
       "base_stats": {
-        "hp": 78,
+        "hp": 90,
         "atk": 101,
         "matk": 101,
         "def": 56,
-        "mdef": 34,
+        "mdef": 22,
         "spd": 90
       },
       "growth_group": "medium",
@@ -1209,101 +1143,32 @@
       },
       "industry": "通信網路業",
       "source_metrics": {
-        "market_cap": 861315971895,
+        "market_cap": 953900424900,
         "shares_outstanding": 561117897.0,
         "revenue_monthly": 46598799000.0,
         "revenue_yoy": 106.61,
         "eps": 58.09,
         "debt_ratio": 64.11,
         "turnover_ratio": 20.69,
-        "volatility_60d": 85.43,
+        "volatility_60d": 88.63,
         "book_value_per_share": 146.74
       }
     },
     {
-      "symbol": "2885",
-      "name": "元大金",
+      "symbol": "3017",
+      "name": "奇鋐",
       "generation": 1,
       "element": "steel",
       "rarity": "rare",
-      "rarity_rank": 18,
+      "rarity_rank": 17,
       "bst": 460,
       "base_stats": {
-        "hp": 99,
-        "atk": 49,
-        "matk": 98,
-        "def": 33,
-        "mdef": 148,
-        "spd": 33
-      },
-      "growth_group": "medium",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "source_metrics": {
-        "market_cap": 823545119074,
-        "shares_outstanding": 13864395944.0,
-        "eps": 3.96,
-        "debt_ratio": 91.55,
-        "turnover_ratio": 5.54,
-        "volatility_60d": 41.12,
-        "book_value_per_share": 29.45
-      }
-    },
-    {
-      "symbol": "6669",
-      "name": "緯穎",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "rare",
-      "rarity_rank": 19,
-      "bst": 460,
-      "base_stats": {
-        "hp": 96,
-        "atk": 107,
-        "matk": 75,
-        "def": 32,
-        "mdef": 86,
-        "spd": 64
+        "hp": 84,
+        "atk": 125,
+        "matk": 56,
+        "def": 56,
+        "mdef": 28,
+        "spd": 111
       },
       "growth_group": "medium",
       "move_pool": [
@@ -1350,15 +1215,15 @@
       },
       "industry": "電腦及週邊設備業",
       "source_metrics": {
-        "market_cap": 817635698600,
-        "shares_outstanding": 584025499.0,
-        "revenue_monthly": 171565687000.0,
-        "revenue_yoy": 77.08,
-        "eps": 94.04,
-        "debt_ratio": 72.73,
-        "turnover_ratio": 16.67,
-        "volatility_60d": 69.74,
-        "book_value_per_share": 321.78
+        "market_cap": 930969512520,
+        "shares_outstanding": 394478607.0,
+        "revenue_monthly": 24130820000.0,
+        "revenue_yoy": 38.82,
+        "eps": 73.86,
+        "debt_ratio": 67.62,
+        "turnover_ratio": 21.38,
+        "volatility_60d": 96.1,
+        "book_value_per_share": 170.53
       }
     },
     {
@@ -1367,7 +1232,7 @@
       "generation": 1,
       "element": "electric",
       "rarity": "rare",
-      "rarity_rank": 20,
+      "rarity_rank": 18,
       "bst": 460,
       "base_stats": {
         "hp": 40,
@@ -1422,32 +1287,104 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 792680453565,
+        "market_cap": 885148672155,
         "shares_outstanding": 134011911.0,
         "revenue_monthly": 8601174000.0,
         "revenue_yoy": 118.52,
         "eps": 40.84,
         "debt_ratio": 66.0,
         "turnover_ratio": 44.97,
-        "volatility_60d": 99.85,
+        "volatility_60d": 100.66,
         "book_value_per_share": 117.38
       }
     },
     {
-      "symbol": "2887",
-      "name": "台新新光金",
+      "symbol": "6669",
+      "name": "緯穎",
       "generation": 1,
       "element": "steel",
       "rarity": "rare",
-      "rarity_rank": 21,
+      "rarity_rank": 19,
       "bst": 460,
       "base_stats": {
-        "hp": 106,
-        "atk": 36,
-        "matk": 106,
-        "def": 35,
-        "mdef": 124,
-        "spd": 53
+        "hp": 105,
+        "atk": 104,
+        "matk": 73,
+        "def": 31,
+        "mdef": 84,
+        "spd": 63
+      },
+      "growth_group": "medium",
+      "move_pool": [
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "steel"
+        },
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "upper_shadow_thrust",
+          "name": "上影線突刺",
+          "power": 70,
+          "pp": 15,
+          "learn_level": 8,
+          "category": "magical",
+          "element": "steel"
+        },
+        {
+          "id": "lower_shadow_probe",
+          "name": "下影線試探",
+          "power": 65,
+          "pp": 20,
+          "learn_level": 18,
+          "category": "magical",
+          "element": "steel"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#90A4AE",
+        "sprite": null
+      },
+      "industry": "電腦及週邊設備業",
+      "source_metrics": {
+        "market_cap": 878958375995,
+        "shares_outstanding": 584025499.0,
+        "revenue_monthly": 171565687000.0,
+        "revenue_yoy": 77.08,
+        "eps": 94.04,
+        "debt_ratio": 72.73,
+        "turnover_ratio": 16.67,
+        "volatility_60d": 71.82,
+        "book_value_per_share": 321.78
+      }
+    },
+    {
+      "symbol": "2885",
+      "name": "元大金",
+      "generation": 1,
+      "element": "steel",
+      "rarity": "rare",
+      "rarity_rank": 20,
+      "bst": 460,
+      "base_stats": {
+        "hp": 99,
+        "atk": 49,
+        "matk": 98,
+        "def": 33,
+        "mdef": 148,
+        "spd": 33
       },
       "growth_group": "medium",
       "move_pool": [
@@ -1493,42 +1430,33 @@
         "sprite": null
       },
       "source_metrics": {
-        "market_cap": 774799662607,
-        "shares_outstanding": 25115061997.0,
-        "eps": 2.47,
-        "debt_ratio": 92.32,
-        "turnover_ratio": 6.85,
-        "volatility_60d": 43.56,
-        "book_value_per_share": 27.07
+        "market_cap": 762541776920,
+        "shares_outstanding": 13864395944.0,
+        "eps": 3.96,
+        "debt_ratio": 91.55,
+        "turnover_ratio": 5.54,
+        "volatility_60d": 41.74,
+        "book_value_per_share": 29.45
       }
     },
     {
-      "symbol": "6505",
-      "name": "台塑化",
+      "symbol": "2887",
+      "name": "台新新光金",
       "generation": 1,
-      "element": "earth",
+      "element": "gold",
       "rarity": "rare",
-      "rarity_rank": 22,
+      "rarity_rank": 21,
       "bst": 460,
       "base_stats": {
-        "hp": 108,
-        "atk": 54,
-        "matk": 68,
-        "def": 135,
-        "mdef": 68,
-        "spd": 27
+        "hp": 92,
+        "atk": 46,
+        "matk": 23,
+        "def": 46,
+        "mdef": 184,
+        "spd": 69
       },
       "growth_group": "medium",
       "move_pool": [
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "earth"
-        },
         {
           "id": "red_three_soldiers",
           "name": "紅三兵",
@@ -1536,42 +1464,51 @@
           "pp": 15,
           "learn_level": 1,
           "category": "physical",
-          "element": "earth"
+          "element": "gold"
         },
         {
-          "id": "upper_shadow_thrust",
-          "name": "上影線突刺",
-          "power": 70,
-          "pp": 15,
-          "learn_level": 8,
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
           "category": "magical",
-          "element": "earth"
+          "element": "gold"
         },
         {
-          "id": "lower_shadow_probe",
-          "name": "下影線試探",
-          "power": 65,
-          "pp": 20,
-          "learn_level": 18,
-          "category": "magical",
-          "element": "earth"
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "gold"
         }
       ],
       "art": {
-        "placeholder_color": "#A1887F",
+        "placeholder_color": "#FFD54F",
         "sprite": null
       },
-      "industry": "油電燃氣業",
+      "industry": "金融保險業",
       "source_metrics": {
-        "market_cap": 738261873030,
-        "shares_outstanding": 9525959652.0,
-        "revenue_monthly": 71798571000.0,
-        "revenue_yoy": 53.4,
-        "eps": 7.08,
-        "debt_ratio": 12.57,
-        "turnover_ratio": 5.62,
-        "volatility_60d": 69.41,
-        "book_value_per_share": 57.95
+        "market_cap": 737127069612,
+        "shares_outstanding": 25115061997.0,
+        "revenue_monthly": 10545367000.0,
+        "revenue_yoy": -54.91,
+        "eps": 2.47,
+        "debt_ratio": 92.32,
+        "turnover_ratio": 6.85,
+        "volatility_60d": 43.26,
+        "book_value_per_share": 27.07
       }
     },
     {
@@ -1580,7 +1517,7 @@
       "generation": 1,
       "element": "fire",
       "rarity": "rare",
-      "rarity_rank": 23,
+      "rarity_rank": 22,
       "bst": 460,
       "base_stats": {
         "hp": 12,
@@ -1635,14 +1572,14 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 694800793760,
+        "market_cap": 736753807790,
         "shares_outstanding": 147203558.0,
         "revenue_monthly": 3469682000.0,
         "revenue_yoy": 103.93,
         "eps": 45.03,
         "debt_ratio": 21.14,
         "turnover_ratio": 33.33,
-        "volatility_60d": 96.16,
+        "volatility_60d": 96.19,
         "book_value_per_share": 183.1
       }
     },
@@ -1650,17 +1587,17 @@
       "symbol": "2886",
       "name": "兆豐金",
       "generation": 1,
-      "element": "steel",
+      "element": "gold",
       "rarity": "rare",
-      "rarity_rank": 24,
+      "rarity_rank": 23,
       "bst": 460,
       "base_stats": {
-        "hp": 99,
-        "atk": 16,
-        "matk": 98,
-        "def": 33,
-        "mdef": 148,
-        "spd": 66
+        "hp": 27,
+        "atk": 27,
+        "matk": 27,
+        "def": 54,
+        "mdef": 217,
+        "spd": 108
       },
       "growth_group": "medium",
       "move_pool": [
@@ -1671,7 +1608,7 @@
           "pp": 15,
           "learn_level": 1,
           "category": "physical",
-          "element": "steel"
+          "element": "gold"
         },
         {
           "id": "gap_up",
@@ -1680,7 +1617,7 @@
           "pp": 10,
           "learn_level": 1,
           "category": "magical",
-          "element": "steel"
+          "element": "gold"
         },
         {
           "id": "long_red_engulfing",
@@ -1689,7 +1626,7 @@
           "pp": 10,
           "learn_level": 15,
           "category": "physical",
-          "element": "steel"
+          "element": "gold"
         },
         {
           "id": "long_black_engulfing",
@@ -1698,90 +1635,24 @@
           "pp": 10,
           "learn_level": 22,
           "category": "physical",
-          "element": "steel"
+          "element": "gold"
         }
       ],
       "art": {
-        "placeholder_color": "#90A4AE",
+        "placeholder_color": "#FFD54F",
         "sprite": null
       },
+      "industry": "金融保險業",
       "source_metrics": {
-        "market_cap": 693460434684,
+        "market_cap": 696427110340,
         "shares_outstanding": 14833378282.0,
+        "revenue_monthly": 4957223000.0,
+        "revenue_yoy": -13.87,
         "eps": 2.21,
         "debt_ratio": 92.72,
         "turnover_ratio": 6.99,
-        "volatility_60d": 39.48,
+        "volatility_60d": 39.15,
         "book_value_per_share": 27.53
-      }
-    },
-    {
-      "symbol": "2884",
-      "name": "玉山金",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "rare",
-      "rarity_rank": 25,
-      "bst": 460,
-      "base_stats": {
-        "hp": 120,
-        "atk": 20,
-        "matk": 120,
-        "def": 20,
-        "mdef": 160,
-        "spd": 20
-      },
-      "growth_group": "medium",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "source_metrics": {
-        "market_cap": 692989259416,
-        "shares_outstanding": 17723510471.0,
-        "eps": 1.99,
-        "debt_ratio": 94.75,
-        "turnover_ratio": 5.46,
-        "volatility_60d": 36.91,
-        "book_value_per_share": 19.69
       }
     },
     {
@@ -1790,15 +1661,15 @@
       "generation": 1,
       "element": "fire",
       "rarity": "rare",
-      "rarity_rank": 26,
+      "rarity_rank": 24,
       "bst": 460,
       "base_stats": {
-        "hp": 54,
-        "atk": 81,
-        "matk": 54,
-        "def": 81,
-        "mdef": 54,
-        "spd": 136
+        "hp": 64,
+        "atk": 77,
+        "matk": 64,
+        "def": 76,
+        "mdef": 51,
+        "spd": 128
       },
       "growth_group": "medium",
       "move_pool": [
@@ -1845,34 +1716,106 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 682895520922,
+        "market_cap": 694242727463,
         "shares_outstanding": 2063128462.0,
         "revenue_monthly": 18030797000.0,
         "revenue_yoy": 47.01,
         "eps": 14.32,
         "debt_ratio": 56.22,
         "turnover_ratio": 47.9,
-        "volatility_60d": 84.9,
+        "volatility_60d": 85.25,
         "book_value_per_share": 92.26
       }
     },
     {
-      "symbol": "2880",
-      "name": "華南金",
+      "symbol": "6505",
+      "name": "台塑化",
       "generation": 1,
-      "element": "gold",
-      "rarity": "common",
-      "rarity_rank": 27,
-      "bst": 420,
+      "element": "earth",
+      "rarity": "rare",
+      "rarity_rank": 25,
+      "bst": 460,
       "base_stats": {
-        "hp": 60,
-        "atk": 30,
-        "matk": 60,
-        "def": 30,
-        "mdef": 210,
-        "spd": 30
+        "hp": 118,
+        "atk": 53,
+        "matk": 66,
+        "def": 131,
+        "mdef": 66,
+        "spd": 26
       },
-      "growth_group": "fast",
+      "growth_group": "medium",
+      "move_pool": [
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "earth"
+        },
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "earth"
+        },
+        {
+          "id": "upper_shadow_thrust",
+          "name": "上影線突刺",
+          "power": 70,
+          "pp": 15,
+          "learn_level": 8,
+          "category": "magical",
+          "element": "earth"
+        },
+        {
+          "id": "lower_shadow_probe",
+          "name": "下影線試探",
+          "power": 65,
+          "pp": 20,
+          "learn_level": 18,
+          "category": "magical",
+          "element": "earth"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#A1887F",
+        "sprite": null
+      },
+      "industry": "油電燃氣業",
+      "source_metrics": {
+        "market_cap": 666817175640,
+        "shares_outstanding": 9525959652.0,
+        "revenue_monthly": 71798571000.0,
+        "revenue_yoy": 53.4,
+        "eps": 7.08,
+        "debt_ratio": 12.57,
+        "turnover_ratio": 5.62,
+        "volatility_60d": 70.4,
+        "book_value_per_share": 57.95
+      }
+    },
+    {
+      "symbol": "2884",
+      "name": "玉山金",
+      "generation": 1,
+      "element": "steel",
+      "rarity": "rare",
+      "rarity_rank": 26,
+      "bst": 460,
+      "base_stats": {
+        "hp": 115,
+        "atk": 19,
+        "matk": 115,
+        "def": 19,
+        "mdef": 173,
+        "spd": 19
+      },
+      "growth_group": "medium",
       "move_pool": [
         {
           "id": "red_three_soldiers",
@@ -1881,7 +1824,7 @@
           "pp": 15,
           "learn_level": 1,
           "category": "physical",
-          "element": "gold"
+          "element": "steel"
         },
         {
           "id": "gap_up",
@@ -1890,7 +1833,7 @@
           "pp": 10,
           "learn_level": 1,
           "category": "magical",
-          "element": "gold"
+          "element": "steel"
         },
         {
           "id": "long_red_engulfing",
@@ -1899,7 +1842,7 @@
           "pp": 10,
           "learn_level": 15,
           "category": "physical",
-          "element": "gold"
+          "element": "steel"
         },
         {
           "id": "long_black_engulfing",
@@ -1908,24 +1851,21 @@
           "pp": 10,
           "learn_level": 22,
           "category": "physical",
-          "element": "gold"
+          "element": "steel"
         }
       ],
       "art": {
-        "placeholder_color": "#FFD54F",
+        "placeholder_color": "#90A4AE",
         "sprite": null
       },
-      "industry": "金融保險業",
       "source_metrics": {
-        "market_cap": 569976263666,
-        "shares_outstanding": 14056134739.0,
-        "revenue_monthly": 6093360000.0,
-        "revenue_yoy": 13.38,
-        "eps": 1.88,
-        "debt_ratio": 94.65,
-        "turnover_ratio": 3.31,
-        "volatility_60d": 45.48,
-        "book_value_per_share": 17.93
+        "market_cap": 662859291615,
+        "shares_outstanding": 17723510471.0,
+        "eps": 1.99,
+        "debt_ratio": 94.75,
+        "turnover_ratio": 5.46,
+        "volatility_60d": 36.9,
+        "book_value_per_share": 19.69
       }
     },
     {
@@ -1934,15 +1874,15 @@
       "generation": 1,
       "element": "steel",
       "rarity": "common",
-      "rarity_rank": 28,
+      "rarity_rank": 27,
       "bst": 420,
       "base_stats": {
-        "hp": 49,
-        "atk": 74,
-        "matk": 99,
-        "def": 87,
-        "mdef": 74,
-        "spd": 37
+        "hp": 51,
+        "atk": 76,
+        "matk": 102,
+        "def": 89,
+        "mdef": 64,
+        "spd": 38
       },
       "growth_group": "fast",
       "move_pool": [
@@ -1989,15 +1929,159 @@
       },
       "industry": "電腦及週邊設備業",
       "source_metrics": {
-        "market_cap": 564010859192,
+        "market_cap": 597034607496,
         "shares_outstanding": 869046008.0,
         "revenue_monthly": 11694465000.0,
         "revenue_yoy": 97.54,
         "eps": 16.21,
         "debt_ratio": 36.6,
         "turnover_ratio": 6.89,
-        "volatility_60d": 53.63,
+        "volatility_60d": 54.89,
         "book_value_per_share": 72.07
+      }
+    },
+    {
+      "symbol": "2880",
+      "name": "華南金",
+      "generation": 1,
+      "element": "gold",
+      "rarity": "common",
+      "rarity_rank": 28,
+      "bst": 420,
+      "base_stats": {
+        "hp": 79,
+        "atk": 26,
+        "matk": 79,
+        "def": 26,
+        "mdef": 184,
+        "spd": 26
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "gold"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "gold"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#FFD54F",
+        "sprite": null
+      },
+      "industry": "金融保險業",
+      "source_metrics": {
+        "market_cap": 548189254821,
+        "shares_outstanding": 14056134739.0,
+        "revenue_monthly": 6093360000.0,
+        "revenue_yoy": 13.38,
+        "eps": 1.88,
+        "debt_ratio": 94.65,
+        "turnover_ratio": 3.31,
+        "volatility_60d": 46.62,
+        "book_value_per_share": 17.93
+      }
+    },
+    {
+      "symbol": "2357",
+      "name": "華碩",
+      "generation": 1,
+      "element": "steel",
+      "rarity": "common",
+      "rarity_rank": 29,
+      "bst": 420,
+      "base_stats": {
+        "hp": 92,
+        "atk": 92,
+        "matk": 41,
+        "def": 52,
+        "mdef": 92,
+        "spd": 51
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "steel"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "steel"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#90A4AE",
+        "sprite": null
+      },
+      "industry": "電腦及週邊設備業",
+      "source_metrics": {
+        "market_cap": 547414326360,
+        "shares_outstanding": 742760280.0,
+        "revenue_monthly": 96063114000.0,
+        "revenue_yoy": 43.63,
+        "eps": 67.96,
+        "debt_ratio": 64.23,
+        "turnover_ratio": 10.49,
+        "volatility_60d": 42.52,
+        "book_value_per_share": 473.19
       }
     },
     {
@@ -2006,7 +2090,7 @@
       "generation": 1,
       "element": "fire",
       "rarity": "common",
-      "rarity_rank": 29,
+      "rarity_rank": 30,
       "bst": 420,
       "base_stats": {
         "hp": 10,
@@ -2061,14 +2145,14 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 559870298000,
+        "market_cap": 538428456800,
         "shares_outstanding": 95297072.0,
         "revenue_monthly": 4556273000.0,
         "revenue_yoy": 174.58,
         "eps": 233.75,
         "debt_ratio": 20.05,
         "turnover_ratio": 18.25,
-        "volatility_60d": 84.22,
+        "volatility_60d": 84.41,
         "book_value_per_share": 477.02
       }
     },
@@ -2078,15 +2162,15 @@
       "generation": 1,
       "element": "gold",
       "rarity": "common",
-      "rarity_rank": 30,
+      "rarity_rank": 31,
       "bst": 420,
       "base_stats": {
-        "hp": 49,
-        "atk": 49,
-        "matk": 25,
-        "def": 25,
-        "mdef": 173,
-        "spd": 99
+        "hp": 70,
+        "atk": 47,
+        "matk": 23,
+        "def": 23,
+        "mdef": 164,
+        "spd": 93
       },
       "growth_group": "fast",
       "move_pool": [
@@ -2133,44 +2217,35 @@
       },
       "industry": "金融保險業",
       "source_metrics": {
-        "market_cap": 557511399264,
+        "market_cap": 534378146183,
         "shares_outstanding": 15422168721.0,
         "revenue_monthly": 5799417000.0,
         "revenue_yoy": -7.03,
         "eps": 2.49,
         "debt_ratio": 93.2,
         "turnover_ratio": 7.8,
-        "volatility_60d": 46.27,
+        "volatility_60d": 46.55,
         "book_value_per_share": 18.95
       }
     },
     {
-      "symbol": "2357",
-      "name": "華碩",
+      "symbol": "3008",
+      "name": "大立光",
       "generation": 1,
-      "element": "steel",
+      "element": "fire",
       "rarity": "common",
-      "rarity_rank": 31,
+      "rarity_rank": 32,
       "bst": 420,
       "base_stats": {
-        "hp": 95,
-        "atk": 95,
-        "matk": 42,
-        "def": 42,
-        "mdef": 94,
-        "spd": 52
+        "hp": 22,
+        "atk": 111,
+        "matk": 22,
+        "def": 111,
+        "mdef": 44,
+        "spd": 110
       },
       "growth_group": "fast",
       "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
         {
           "id": "gap_up",
           "name": "向上跳空",
@@ -2178,42 +2253,51 @@
           "pp": 10,
           "learn_level": 1,
           "category": "magical",
-          "element": "steel"
+          "element": "fire"
         },
         {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
           "category": "physical",
-          "element": "steel"
+          "element": "fire"
         },
         {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
+          "id": "upper_shadow_thrust",
+          "name": "上影線突刺",
+          "power": 70,
+          "pp": 15,
+          "learn_level": 8,
+          "category": "magical",
+          "element": "fire"
+        },
+        {
+          "id": "lower_shadow_probe",
+          "name": "下影線試探",
+          "power": 65,
+          "pp": 20,
+          "learn_level": 18,
+          "category": "magical",
+          "element": "fire"
         }
       ],
       "art": {
-        "placeholder_color": "#90A4AE",
+        "placeholder_color": "#FF8A65",
         "sprite": null
       },
-      "industry": "電腦及週邊設備業",
+      "industry": "光電業",
       "source_metrics": {
-        "market_cap": 557070210000,
-        "shares_outstanding": 742760280.0,
-        "revenue_monthly": 96063114000.0,
-        "revenue_yoy": 43.63,
-        "eps": 67.96,
-        "debt_ratio": 64.23,
-        "turnover_ratio": 10.49,
-        "volatility_60d": 41.37,
-        "book_value_per_share": 473.19
+        "market_cap": 529732697850,
+        "shares_outstanding": 130798197.0,
+        "revenue_monthly": 4978890000.0,
+        "revenue_yoy": -6.28,
+        "eps": 121.98,
+        "debt_ratio": 12.65,
+        "turnover_ratio": 41.03,
+        "volatility_60d": 86.05,
+        "book_value_per_share": 1462.73
       }
     },
     {
@@ -2222,12 +2306,12 @@
       "generation": 1,
       "element": "water",
       "rarity": "common",
-      "rarity_rank": 32,
+      "rarity_rank": 33,
       "bst": 420,
       "base_stats": {
         "hp": 75,
-        "atk": 75,
-        "matk": 65,
+        "atk": 65,
+        "matk": 75,
         "def": 65,
         "mdef": 84,
         "spd": 56
@@ -2277,14 +2361,14 @@
       },
       "industry": "航運業",
       "source_metrics": {
-        "market_cap": 544508313494,
+        "market_cap": 527187969526,
         "shares_outstanding": 2165042996.0,
         "revenue_monthly": 50725244000.0,
         "revenue_yoy": 83.57,
         "eps": 32.77,
         "debt_ratio": 37.85,
         "turnover_ratio": 16.62,
-        "volatility_60d": 43.73,
+        "volatility_60d": 43.6,
         "book_value_per_share": 281.15
       }
     },
@@ -2294,12 +2378,12 @@
       "generation": 1,
       "element": "grass",
       "rarity": "common",
-      "rarity_rank": 33,
+      "rarity_rank": 34,
       "bst": 420,
       "base_stats": {
         "hp": 11,
-        "atk": 82,
-        "matk": 93,
+        "atk": 70,
+        "matk": 105,
         "def": 117,
         "mdef": 35,
         "spd": 82
@@ -2349,228 +2433,15 @@
       },
       "industry": "生技醫療業",
       "source_metrics": {
-        "market_cap": 542838787260,
+        "market_cap": 515380015920,
         "shares_outstanding": 422442636.0,
         "revenue_monthly": 3137321000.0,
         "revenue_yoy": 101.96,
         "eps": 18.43,
         "debt_ratio": 16.76,
         "turnover_ratio": 19.06,
-        "volatility_60d": 59.67,
+        "volatility_60d": 59.08,
         "book_value_per_share": 98.74
-      }
-    },
-    {
-      "symbol": "2892",
-      "name": "第一金",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "common",
-      "rarity_rank": 34,
-      "bst": 420,
-      "base_stats": {
-        "hp": 93,
-        "atk": 16,
-        "matk": 93,
-        "def": 16,
-        "mdef": 140,
-        "spd": 62
-      },
-      "growth_group": "fast",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "source_metrics": {
-        "market_cap": 513347030805,
-        "shares_outstanding": 14379468650.0,
-        "eps": 1.82,
-        "debt_ratio": 94.26,
-        "turnover_ratio": 7.19,
-        "volatility_60d": 37.6,
-        "book_value_per_share": 21.5
-      }
-    },
-    {
-      "symbol": "3231",
-      "name": "緯創",
-      "generation": 1,
-      "element": "steel",
-      "rarity": "common",
-      "rarity_rank": 35,
-      "bst": 420,
-      "base_stats": {
-        "hp": 102,
-        "atk": 61,
-        "matk": 82,
-        "def": 31,
-        "mdef": 72,
-        "spd": 72
-      },
-      "growth_group": "fast",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "steel"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "steel"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#90A4AE",
-        "sprite": null
-      },
-      "industry": "電腦及週邊設備業",
-      "source_metrics": {
-        "market_cap": 511046495250,
-        "shares_outstanding": 3429842250.0,
-        "revenue_monthly": 560866508000.0,
-        "revenue_yoy": 99.86,
-        "eps": 13.54,
-        "debt_ratio": 78.59,
-        "turnover_ratio": 18.72,
-        "volatility_60d": 53.79,
-        "book_value_per_share": 77.75
-      }
-    },
-    {
-      "symbol": "3008",
-      "name": "大立光",
-      "generation": 1,
-      "element": "fire",
-      "rarity": "common",
-      "rarity_rank": 36,
-      "bst": 420,
-      "base_stats": {
-        "hp": 12,
-        "atk": 120,
-        "matk": 12,
-        "def": 120,
-        "mdef": 48,
-        "spd": 108
-      },
-      "growth_group": "fast",
-      "move_pool": [
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "fire"
-        },
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "fire"
-        },
-        {
-          "id": "upper_shadow_thrust",
-          "name": "上影線突刺",
-          "power": 70,
-          "pp": 15,
-          "learn_level": 8,
-          "category": "magical",
-          "element": "fire"
-        },
-        {
-          "id": "lower_shadow_probe",
-          "name": "下影線試探",
-          "power": 65,
-          "pp": 20,
-          "learn_level": 18,
-          "category": "magical",
-          "element": "fire"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#FF8A65",
-        "sprite": null
-      },
-      "industry": "光電業",
-      "source_metrics": {
-        "market_cap": 509458977315,
-        "shares_outstanding": 130798197.0,
-        "revenue_monthly": 4978890000.0,
-        "revenue_yoy": -6.28,
-        "eps": 121.98,
-        "debt_ratio": 12.65,
-        "turnover_ratio": 41.03,
-        "volatility_60d": 87.85,
-        "book_value_per_share": 1462.73
       }
     },
     {
@@ -2579,15 +2450,15 @@
       "generation": 1,
       "element": "electric",
       "rarity": "common",
-      "rarity_rank": 37,
+      "rarity_rank": 35,
       "bst": 420,
       "base_stats": {
-        "hp": 23,
-        "atk": 114,
-        "matk": 68,
-        "def": 102,
-        "mdef": 45,
-        "spd": 68
+        "hp": 22,
+        "atk": 111,
+        "matk": 77,
+        "def": 100,
+        "mdef": 44,
+        "spd": 66
       },
       "growth_group": "fast",
       "move_pool": [
@@ -2634,15 +2505,303 @@
       },
       "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 494807500000,
+        "market_cap": 511001200000,
         "shares_outstanding": 179930000.0,
         "revenue_monthly": 5241066000.0,
         "revenue_yoy": 73.24,
         "eps": 93.47,
         "debt_ratio": 22.19,
         "turnover_ratio": 13.28,
-        "volatility_60d": 86.9,
+        "volatility_60d": 89.92,
         "book_value_per_share": 351.4
+      }
+    },
+    {
+      "symbol": "2892",
+      "name": "第一金",
+      "generation": 1,
+      "element": "gold",
+      "rarity": "common",
+      "rarity_rank": 36,
+      "bst": 420,
+      "base_stats": {
+        "hp": 44,
+        "atk": 22,
+        "matk": 44,
+        "def": 22,
+        "mdef": 199,
+        "spd": 89
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "gold"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "gold"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#FFD54F",
+        "sprite": null
+      },
+      "industry": "金融保險業",
+      "source_metrics": {
+        "market_cap": 496091668425,
+        "shares_outstanding": 14379468650.0,
+        "revenue_monthly": 5600354000.0,
+        "revenue_yoy": -1.95,
+        "eps": 1.82,
+        "debt_ratio": 94.26,
+        "turnover_ratio": 7.19,
+        "volatility_60d": 37.79,
+        "book_value_per_share": 21.5
+      }
+    },
+    {
+      "symbol": "3231",
+      "name": "緯創",
+      "generation": 1,
+      "element": "steel",
+      "rarity": "common",
+      "rarity_rank": 37,
+      "bst": 420,
+      "base_stats": {
+        "hp": 105,
+        "atk": 53,
+        "matk": 84,
+        "def": 32,
+        "mdef": 73,
+        "spd": 73
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "steel"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "steel"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "steel"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#90A4AE",
+        "sprite": null
+      },
+      "industry": "電腦及週邊設備業",
+      "source_metrics": {
+        "market_cap": 490467441750,
+        "shares_outstanding": 3429842250.0,
+        "revenue_monthly": 560866508000.0,
+        "revenue_yoy": 99.86,
+        "eps": 13.54,
+        "debt_ratio": 78.59,
+        "turnover_ratio": 18.72,
+        "volatility_60d": 54.21,
+        "book_value_per_share": 77.75
+      }
+    },
+    {
+      "symbol": "2344",
+      "name": "華邦電",
+      "generation": 1,
+      "element": "electric",
+      "rarity": "common",
+      "rarity_rank": 38,
+      "bst": 420,
+      "base_stats": {
+        "hp": 68,
+        "atk": 59,
+        "matk": 98,
+        "def": 78,
+        "mdef": 29,
+        "spd": 88
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "electric"
+        },
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "electric"
+        },
+        {
+          "id": "upper_shadow_thrust",
+          "name": "上影線突刺",
+          "power": 70,
+          "pp": 15,
+          "learn_level": 8,
+          "category": "magical",
+          "element": "electric"
+        },
+        {
+          "id": "lower_shadow_probe",
+          "name": "下影線試探",
+          "power": 65,
+          "pp": 20,
+          "learn_level": 18,
+          "category": "magical",
+          "element": "electric"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#4FC3F7",
+        "sprite": null
+      },
+      "industry": "半導體業",
+      "source_metrics": {
+        "market_cap": 483850307205,
+        "shares_outstanding": 4720490802.0,
+        "revenue_monthly": 30520196000.0,
+        "revenue_yoy": 253.67,
+        "eps": 15.32,
+        "debt_ratio": 32.94,
+        "turnover_ratio": 33.21,
+        "volatility_60d": 84.87,
+        "book_value_per_share": 46.04
+      }
+    },
+    {
+      "symbol": "3045",
+      "name": "台灣大",
+      "generation": 1,
+      "element": "psychic",
+      "rarity": "common",
+      "rarity_rank": 39,
+      "bst": 420,
+      "base_stats": {
+        "hp": 89,
+        "atk": 51,
+        "matk": 51,
+        "def": 76,
+        "mdef": 115,
+        "spd": 38
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "psychic"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "psychic"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "psychic"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "psychic"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#BA68C8",
+        "sprite": null
+      },
+      "industry": "通信網路業",
+      "source_metrics": {
+        "market_cap": 482184316442,
+        "shares_outstanding": 3723431015.0,
+        "revenue_monthly": 27674213000.0,
+        "revenue_yoy": 19.74,
+        "eps": 4.26,
+        "debt_ratio": 59.44,
+        "turnover_ratio": 6.67,
+        "volatility_60d": 22.73,
+        "book_value_per_share": 29.04
       }
     },
     {
@@ -2651,7 +2810,7 @@
       "generation": 1,
       "element": "steel",
       "rarity": "common",
-      "rarity_rank": 38,
+      "rarity_rank": 40,
       "bst": 420,
       "base_stats": {
         "hp": 97,
@@ -2705,157 +2864,13 @@
         "sprite": null
       },
       "source_metrics": {
-        "market_cap": 478684071795,
+        "market_cap": 456617075578,
         "shares_outstanding": 16974612475.0,
         "eps": 2.26,
         "debt_ratio": 89.13,
         "turnover_ratio": 6.29,
-        "volatility_60d": 43.8,
+        "volatility_60d": 43.23,
         "book_value_per_share": 27.11
-      }
-    },
-    {
-      "symbol": "2344",
-      "name": "華邦電",
-      "generation": 1,
-      "element": "electric",
-      "rarity": "common",
-      "rarity_rank": 39,
-      "bst": 420,
-      "base_stats": {
-        "hp": 60,
-        "atk": 60,
-        "matk": 100,
-        "def": 80,
-        "mdef": 30,
-        "spd": 90
-      },
-      "growth_group": "fast",
-      "move_pool": [
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "electric"
-        },
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "electric"
-        },
-        {
-          "id": "upper_shadow_thrust",
-          "name": "上影線突刺",
-          "power": 70,
-          "pp": 15,
-          "learn_level": 8,
-          "category": "magical",
-          "element": "electric"
-        },
-        {
-          "id": "lower_shadow_probe",
-          "name": "下影線試探",
-          "power": 65,
-          "pp": 20,
-          "learn_level": 18,
-          "category": "magical",
-          "element": "electric"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#4FC3F7",
-        "sprite": null
-      },
-      "industry": "半導體業",
-      "source_metrics": {
-        "market_cap": 476769571002,
-        "shares_outstanding": 4720490802.0,
-        "revenue_monthly": 30520196000.0,
-        "revenue_yoy": 253.67,
-        "eps": 15.32,
-        "debt_ratio": 32.94,
-        "turnover_ratio": 33.21,
-        "volatility_60d": 83.69,
-        "book_value_per_share": 46.04
-      }
-    },
-    {
-      "symbol": "3045",
-      "name": "台灣大",
-      "generation": 1,
-      "element": "psychic",
-      "rarity": "common",
-      "rarity_rank": 40,
-      "bst": 420,
-      "base_stats": {
-        "hp": 84,
-        "atk": 56,
-        "matk": 42,
-        "def": 70,
-        "mdef": 126,
-        "spd": 42
-      },
-      "growth_group": "fast",
-      "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "psychic"
-        },
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "psychic"
-        },
-        {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
-          "category": "physical",
-          "element": "psychic"
-        },
-        {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "psychic"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#BA68C8",
-        "sprite": null
-      },
-      "industry": "通信網路業",
-      "source_metrics": {
-        "market_cap": 476599169920,
-        "shares_outstanding": 3723431015.0,
-        "revenue_monthly": 27674213000.0,
-        "revenue_yoy": 19.74,
-        "eps": 4.26,
-        "debt_ratio": 59.44,
-        "turnover_ratio": 6.67,
-        "volatility_60d": 22.73,
-        "book_value_per_share": 29.04
       }
     },
     {
@@ -2867,11 +2882,11 @@
       "rarity_rank": 41,
       "bst": 420,
       "base_stats": {
-        "hp": 68,
-        "atk": 68,
+        "hp": 81,
+        "atk": 54,
         "matk": 68,
         "def": 68,
-        "mdef": 67,
+        "mdef": 68,
         "spd": 81
       },
       "growth_group": "fast",
@@ -2919,14 +2934,14 @@
       },
       "industry": "電腦及週邊設備業",
       "source_metrics": {
-        "market_cap": 447255175430,
+        "market_cap": 442702959904,
         "shares_outstanding": 2276107763.0,
         "revenue_monthly": 22004825000.0,
         "revenue_yoy": 54.46,
         "eps": 8.08,
         "debt_ratio": 62.88,
         "turnover_ratio": 16.8,
-        "volatility_60d": 70.68,
+        "volatility_60d": 71.76,
         "book_value_per_share": 42.95
       }
     },
@@ -2939,12 +2954,12 @@
       "rarity_rank": 42,
       "bst": 420,
       "base_stats": {
-        "hp": 116,
-        "atk": 43,
-        "matk": 15,
-        "def": 58,
-        "mdef": 145,
-        "spd": 43
+        "hp": 112,
+        "atk": 42,
+        "matk": 28,
+        "def": 56,
+        "mdef": 140,
+        "spd": 42
       },
       "growth_group": "fast",
       "move_pool": [
@@ -2991,15 +3006,87 @@
       },
       "industry": "食品工業",
       "source_metrics": {
-        "market_cap": 445470009006,
+        "market_cap": 439787993585,
         "shares_outstanding": 5682015421.0,
         "revenue_monthly": 54445545000.0,
         "revenue_yoy": 6.42,
         "eps": 3.7,
         "debt_ratio": 71.13,
         "turnover_ratio": 6.61,
-        "volatility_60d": 22.63,
+        "volatility_60d": 22.77,
         "book_value_per_share": 25.45
+      }
+    },
+    {
+      "symbol": "5880",
+      "name": "合庫金",
+      "generation": 1,
+      "element": "gold",
+      "rarity": "common",
+      "rarity_rank": 43,
+      "bst": 420,
+      "base_stats": {
+        "hp": 26,
+        "atk": 26,
+        "matk": 53,
+        "def": 26,
+        "mdef": 263,
+        "spd": 26
+      },
+      "growth_group": "fast",
+      "move_pool": [
+        {
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
+          "category": "magical",
+          "element": "gold"
+        },
+        {
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "gold"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "gold"
+        }
+      ],
+      "art": {
+        "placeholder_color": "#FFD54F",
+        "sprite": null
+      },
+      "industry": "金融保險業",
+      "source_metrics": {
+        "market_cap": 398609416358,
+        "shares_outstanding": 16072960337.0,
+        "revenue_monthly": 4866040000.0,
+        "revenue_yoy": -5.66,
+        "eps": 1.22,
+        "debt_ratio": 94.57,
+        "turnover_ratio": 2.77,
+        "volatility_60d": 26.65,
+        "book_value_per_share": 18.27
       }
     },
     {
@@ -3008,15 +3095,15 @@
       "generation": 1,
       "element": "electric",
       "rarity": "common",
-      "rarity_rank": 43,
+      "rarity_rank": 44,
       "bst": 420,
       "base_stats": {
-        "hp": 23,
-        "atk": 91,
-        "matk": 102,
-        "def": 80,
-        "mdef": 45,
-        "spd": 79
+        "hp": 22,
+        "atk": 89,
+        "matk": 100,
+        "def": 77,
+        "mdef": 44,
+        "spd": 88
       },
       "growth_group": "fast",
       "move_pool": [
@@ -3063,44 +3150,35 @@
       },
       "industry": "其他電子業",
       "source_metrics": {
-        "market_cap": 429498199420,
+        "market_cap": 395478540060,
         "shares_outstanding": 425245742.0,
         "revenue_monthly": 5336197000.0,
         "revenue_yoy": 108.61,
         "eps": 34.61,
         "debt_ratio": 40.75,
         "turnover_ratio": 20.2,
-        "volatility_60d": 90.31,
+        "volatility_60d": 90.55,
         "book_value_per_share": 91.05
       }
     },
     {
-      "symbol": "5880",
-      "name": "合庫金",
+      "symbol": "3661",
+      "name": "世芯-KY",
       "generation": 1,
-      "element": "steel",
+      "element": "electric",
       "rarity": "common",
-      "rarity_rank": 44,
+      "rarity_rank": 45,
       "bst": 420,
       "base_stats": {
-        "hp": 101,
-        "atk": 17,
+        "hp": 30,
+        "atk": 90,
         "matk": 100,
-        "def": 17,
-        "mdef": 168,
-        "spd": 17
+        "def": 80,
+        "mdef": 20,
+        "spd": 100
       },
       "growth_group": "fast",
       "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "steel"
-        },
         {
           "id": "gap_up",
           "name": "向上跳空",
@@ -3108,39 +3186,51 @@
           "pp": 10,
           "learn_level": 1,
           "category": "magical",
-          "element": "steel"
+          "element": "electric"
         },
         {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
           "category": "physical",
-          "element": "steel"
+          "element": "electric"
         },
         {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
-          "element": "steel"
+          "id": "upper_shadow_thrust",
+          "name": "上影線突刺",
+          "power": 70,
+          "pp": 15,
+          "learn_level": 8,
+          "category": "magical",
+          "element": "electric"
+        },
+        {
+          "id": "lower_shadow_probe",
+          "name": "下影線試探",
+          "power": 65,
+          "pp": 20,
+          "learn_level": 18,
+          "category": "magical",
+          "element": "electric"
         }
       ],
       "art": {
-        "placeholder_color": "#90A4AE",
+        "placeholder_color": "#4FC3F7",
         "sprite": null
       },
+      "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 409056840577,
-        "shares_outstanding": 16072960337.0,
-        "eps": 1.22,
-        "debt_ratio": 94.57,
-        "turnover_ratio": 2.77,
-        "volatility_60d": 26.85,
-        "book_value_per_share": 18.27
+        "market_cap": 388411439680,
+        "shares_outstanding": 86409664.0,
+        "revenue_monthly": 10544618000.0,
+        "revenue_yoy": 520.89,
+        "eps": 75.94,
+        "debt_ratio": 32.5,
+        "turnover_ratio": 83.66,
+        "volatility_60d": 92.8,
+        "book_value_per_share": 738.07
       }
     },
     {
@@ -3149,15 +3239,15 @@
       "generation": 1,
       "element": "psychic",
       "rarity": "common",
-      "rarity_rank": 45,
+      "rarity_rank": 46,
       "bst": 420,
       "base_stats": {
-        "hp": 50,
-        "atk": 50,
-        "matk": 17,
-        "def": 118,
-        "mdef": 151,
-        "spd": 34
+        "hp": 62,
+        "atk": 47,
+        "matk": 47,
+        "def": 109,
+        "mdef": 124,
+        "spd": 31
       },
       "growth_group": "fast",
       "move_pool": [
@@ -3204,31 +3294,31 @@
       },
       "industry": "通信網路業",
       "source_metrics": {
-        "market_cap": 378809062485,
+        "market_cap": 375201357128,
         "shares_outstanding": 3607705357.0,
         "revenue_monthly": 11211597000.0,
         "revenue_yoy": 8.72,
         "eps": 3.16,
         "debt_ratio": 49.86,
         "turnover_ratio": 5.75,
-        "volatility_60d": 25.85,
+        "volatility_60d": 26.82,
         "book_value_per_share": 24.91
       }
     },
     {
-      "symbol": "8046",
-      "name": "南電",
+      "symbol": "2368",
+      "name": "金像電",
       "generation": 1,
       "element": "fire",
       "rarity": "common",
-      "rarity_rank": 46,
+      "rarity_rank": 47,
       "bst": 420,
       "base_stats": {
         "hp": 36,
-        "atk": 60,
+        "atk": 84,
         "matk": 84,
-        "def": 108,
-        "mdef": 12,
+        "def": 72,
+        "mdef": 24,
         "spd": 120
       },
       "growth_group": "fast",
@@ -3276,15 +3366,15 @@
       },
       "industry": "電子零組件業",
       "source_metrics": {
-        "market_cap": 357329514311,
-        "shares_outstanding": 646165487.0,
-        "revenue_monthly": 6687764000.0,
-        "revenue_yoy": 89.22,
-        "eps": 10.63,
-        "debt_ratio": 23.07,
-        "turnover_ratio": 44.89,
-        "volatility_60d": 94.65,
-        "book_value_per_share": 81.79
+        "market_cap": 346478516716,
+        "shares_outstanding": 530594972.0,
+        "revenue_monthly": 9369261000.0,
+        "revenue_yoy": 71.81,
+        "eps": 28.41,
+        "debt_ratio": 51.93,
+        "turnover_ratio": 45.22,
+        "volatility_60d": 105.59,
+        "book_value_per_share": 101.29
       }
     },
     {
@@ -3293,27 +3383,18 @@
       "generation": 1,
       "element": "earth",
       "rarity": "common",
-      "rarity_rank": 47,
+      "rarity_rank": 48,
       "bst": 420,
       "base_stats": {
-        "hp": 65,
-        "atk": 32,
-        "matk": 32,
-        "def": 145,
-        "mdef": 65,
-        "spd": 81
+        "hp": 75,
+        "atk": 30,
+        "matk": 45,
+        "def": 135,
+        "mdef": 60,
+        "spd": 75
       },
       "growth_group": "fast",
       "move_pool": [
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "earth"
-        },
         {
           "id": "gap_up",
           "name": "向上跳空",
@@ -3324,21 +3405,30 @@
           "element": "earth"
         },
         {
-          "id": "long_red_engulfing",
-          "name": "長紅吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 15,
+          "id": "red_three_soldiers",
+          "name": "紅三兵",
+          "power": 80,
+          "pp": 15,
+          "learn_level": 1,
           "category": "physical",
           "element": "earth"
         },
         {
-          "id": "long_black_engulfing",
-          "name": "長黑吞噬",
-          "power": 95,
-          "pp": 10,
-          "learn_level": 22,
-          "category": "physical",
+          "id": "upper_shadow_thrust",
+          "name": "上影線突刺",
+          "power": 70,
+          "pp": 15,
+          "learn_level": 8,
+          "category": "magical",
+          "element": "earth"
+        },
+        {
+          "id": "lower_shadow_probe",
+          "name": "下影線試探",
+          "power": 65,
+          "pp": 20,
+          "learn_level": 18,
+          "category": "magical",
           "element": "earth"
         }
       ],
@@ -3348,116 +3438,35 @@
       },
       "industry": "塑膠工業",
       "source_metrics": {
-        "market_cap": 356481483736,
+        "market_cap": 345023150330,
         "shares_outstanding": 6365740781.0,
         "revenue_monthly": 14975747000.0,
         "revenue_yoy": 11.85,
         "eps": 3.09,
         "debt_ratio": 20.77,
         "turnover_ratio": 10.65,
-        "volatility_60d": 66.84,
+        "volatility_60d": 66.95,
         "book_value_per_share": 106.93
       }
     },
     {
-      "symbol": "4958",
-      "name": "臻鼎-KY",
+      "symbol": "2379",
+      "name": "瑞昱",
       "generation": 1,
-      "element": "fire",
-      "rarity": "common",
-      "rarity_rank": 48,
-      "bst": 420,
-      "base_stats": {
-        "hp": 77,
-        "atk": 51,
-        "matk": 38,
-        "def": 89,
-        "mdef": 38,
-        "spd": 127
-      },
-      "growth_group": "fast",
-      "move_pool": [
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "fire"
-        },
-        {
-          "id": "red_three_soldiers",
-          "name": "紅三兵",
-          "power": 80,
-          "pp": 15,
-          "learn_level": 1,
-          "category": "physical",
-          "element": "fire"
-        },
-        {
-          "id": "upper_shadow_thrust",
-          "name": "上影線突刺",
-          "power": 70,
-          "pp": 15,
-          "learn_level": 8,
-          "category": "magical",
-          "element": "fire"
-        },
-        {
-          "id": "lower_shadow_probe",
-          "name": "下影線試探",
-          "power": 65,
-          "pp": 20,
-          "learn_level": 18,
-          "category": "magical",
-          "element": "fire"
-        }
-      ],
-      "art": {
-        "placeholder_color": "#FF8A65",
-        "sprite": null
-      },
-      "industry": "電子零組件業",
-      "source_metrics": {
-        "market_cap": 352008120770,
-        "shares_outstanding": 1135510067.0,
-        "revenue_monthly": 25745025000.0,
-        "revenue_yoy": 42.07,
-        "eps": 7.66,
-        "debt_ratio": 43.29,
-        "turnover_ratio": 45.0,
-        "volatility_60d": 93.2,
-        "book_value_per_share": 147.9
-      }
-    },
-    {
-      "symbol": "2368",
-      "name": "金像電",
-      "generation": 1,
-      "element": "fire",
+      "element": "electric",
       "rarity": "common",
       "rarity_rank": 49,
       "bst": 420,
       "base_stats": {
-        "hp": 37,
-        "atk": 86,
+        "hp": 49,
+        "atk": 87,
         "matk": 74,
-        "def": 74,
-        "mdef": 25,
-        "spd": 124
+        "def": 49,
+        "mdef": 87,
+        "spd": 74
       },
       "growth_group": "fast",
       "move_pool": [
-        {
-          "id": "gap_up",
-          "name": "向上跳空",
-          "power": 85,
-          "pp": 10,
-          "learn_level": 1,
-          "category": "magical",
-          "element": "fire"
-        },
         {
           "id": "red_three_soldiers",
           "name": "紅三兵",
@@ -3465,42 +3474,51 @@
           "pp": 15,
           "learn_level": 1,
           "category": "physical",
-          "element": "fire"
+          "element": "electric"
         },
         {
-          "id": "upper_shadow_thrust",
-          "name": "上影線突刺",
-          "power": 70,
-          "pp": 15,
-          "learn_level": 8,
+          "id": "gap_up",
+          "name": "向上跳空",
+          "power": 85,
+          "pp": 10,
+          "learn_level": 1,
           "category": "magical",
-          "element": "fire"
+          "element": "electric"
         },
         {
-          "id": "lower_shadow_probe",
-          "name": "下影線試探",
-          "power": 65,
-          "pp": 20,
-          "learn_level": 18,
-          "category": "magical",
-          "element": "fire"
+          "id": "long_red_engulfing",
+          "name": "長紅吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 15,
+          "category": "physical",
+          "element": "electric"
+        },
+        {
+          "id": "long_black_engulfing",
+          "name": "長黑吞噬",
+          "power": 95,
+          "pp": 10,
+          "learn_level": 22,
+          "category": "physical",
+          "element": "electric"
         }
       ],
       "art": {
-        "placeholder_color": "#FF8A65",
+        "placeholder_color": "#4FC3F7",
         "sprite": null
       },
-      "industry": "電子零組件業",
+      "industry": "半導體業",
       "source_metrics": {
-        "market_cap": 343825541856,
-        "shares_outstanding": 530594972.0,
-        "revenue_monthly": 9369261000.0,
-        "revenue_yoy": 71.81,
-        "eps": 28.41,
-        "debt_ratio": 51.93,
-        "turnover_ratio": 45.22,
-        "volatility_60d": 105.4,
-        "book_value_per_share": 101.29
+        "market_cap": 344877956829,
+        "shares_outstanding": 515512641.0,
+        "revenue_monthly": 13780816000.0,
+        "revenue_yoy": 55.15,
+        "eps": 23.91,
+        "debt_ratio": 67.3,
+        "turnover_ratio": 15.52,
+        "volatility_60d": 44.28,
+        "book_value_per_share": 106.1
       }
     },
     {
@@ -3512,12 +3530,12 @@
       "rarity_rank": 50,
       "bst": 420,
       "base_stats": {
-        "hp": 92,
-        "atk": 26,
-        "matk": 66,
-        "def": 118,
-        "mdef": 52,
-        "spd": 66
+        "hp": 89,
+        "atk": 25,
+        "matk": 76,
+        "def": 115,
+        "mdef": 51,
+        "spd": 64
       },
       "growth_group": "fast",
       "move_pool": [
@@ -3564,14 +3582,14 @@
       },
       "industry": "塑膠工業",
       "source_metrics": {
-        "market_cap": 337018211732,
+        "market_cap": 329398669554,
         "shares_outstanding": 5861186291.0,
         "revenue_monthly": 33668810000.0,
         "revenue_yoy": 61.24,
         "eps": 3.03,
         "debt_ratio": 20.29,
         "turnover_ratio": 9.17,
-        "volatility_60d": 71.87,
+        "volatility_60d": 71.95,
         "book_value_per_share": 102.88
       }
     }
