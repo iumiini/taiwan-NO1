@@ -3,26 +3,26 @@
   "generation": 1,
   "season": "2026-S4",
   "market_date": "2026-12-24",
-  "generated_at": "2026-12-25T01:46:29+08:00",
+  "generated_at": "2026-12-26T01:47:24+08:00",
   "next_settlement_at": "2026-12-25T19:00:00+08:00",
   "files": {
     "species": {
       "path": "species.json",
       "sha256": "8f9d7e3c929f5c8c167aae615a7e3145bbd1fa34753f9a7b4f2fafa05c3ee2c4",
       "bytes": 87676,
-      "updated_at": "2026-12-25T01:46:29.215367+08:00"
+      "updated_at": "2026-12-26T01:47:24.428798+08:00"
     },
     "daily": {
       "path": "daily/2026-12-24.json",
       "sha256": "a46c3700b1dc79aca1b6150b4d725979a9b368f9293c070816f3387ae25cd3d9",
       "bytes": 69471,
-      "updated_at": "2026-12-25T01:46:29.218589+08:00"
+      "updated_at": "2026-12-26T01:47:24.431337+08:00"
     },
     "balance": {
       "path": "balance.json",
       "sha256": "e9b08c7728ab5a79e5b44210afebea60224ef4c82a5874b1800baa18e54815bf",
       "bytes": 4493,
-      "updated_at": "2026-12-25T01:46:29.219027+08:00"
+      "updated_at": "2026-12-26T01:47:24.431630+08:00"
     }
   },
   "pipeline": {
@@ -35,7 +35,7 @@
       {
         "name": "twse-company-profile",
         "endpoint": "/opendata/t187ap03_L",
-        "record_count": 1101
+        "record_count": 1102
       },
       {
         "name": "twse-bwibbu-d",
