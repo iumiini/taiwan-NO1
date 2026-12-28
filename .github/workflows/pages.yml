@@ -9,6 +9,7 @@ on:
       - claude/github-connection-check-wiojxk
     paths:
       - "site/**"
+      - "tools/check_pages.py"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -40,6 +41,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
+
+      # 發布前把關：逐一打開每一檔的詳細頁，講到別家公司就中止，線上維持舊版。
+      # 放在這裡是因為改網頁、每日結算、手動執行都會經過這支 workflow。
+      # 瀏覽器用 runner 內建的 Chrome，不另外下載。
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "playwright>=1.40,<2"
+      - name: 檢查每一頁只講自己那一家
+        run: python3 tools/check_pages.py site
 
       # enablement 只負責在 Pages 完全沒開啟時把它開起來；已經設成分支模式的
       # 站台它不會改。實測：Source 停在 Deploy from a branch 時，這一步會通過，
