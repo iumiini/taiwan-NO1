@@ -171,7 +171,19 @@ def collect(size: int, skip_ticker: bool, refreeze: bool = False,
     # 名單可指定以過去某一天的收盤價凍結；當日行情仍取最新，兩者用途不同。
     freeze_caps, freeze_date = caps, market_date
     needs_freeze = refreeze or not universe.frozen_path(season).exists()
-    if freeze_on and needs_freeze:
+    # 換季不等於換成員：只有 data/season_roster.json 列出的賽季才重選，其餘沿用前一季。
+    if needs_freeze and not (refreeze or freeze_on):
+        plan = universe.refresh_plan()
+        if season in plan:
+            freeze_on = plan[season]
+        else:
+            universe.carry_over(season)
+            needs_freeze = False
+            log(f"   {season} 未指定重選，沿用前一季名單")
+    if freeze_on and needs_freeze and market_date < freeze_on:
+        raise sources.SourceError(
+            f"名單要用 {freeze_on} 收盤選出，但行情只到 {market_date}")
+    if freeze_on and needs_freeze and freeze_on != market_date:
         log(f"   以 {freeze_on} 收盤價重算市值供凍結…")
         freeze_caps = universe.caps_from_closes(
             sources.closing_prices_on(freeze_on), profiles, tradable=set(quotes))

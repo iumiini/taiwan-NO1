@@ -72,6 +72,29 @@ def caps_from_closes(closes: dict[str, float], profiles: dict[str, dict],
     return caps
 
 
+def refresh_plan() -> dict[str, str | None]:
+    """要重新選股的賽季 → 選股用的收盤日（None＝執行當晚的最新收盤）。"""
+    return json.loads((DATA_DIR / "season_roster.json").read_text())["refresh"]
+
+
+def previous_roster(season: str) -> dict:
+    """本季之前最近一份名單檔。檔名 YYYY-Sn 依字串排序即為時間順序。"""
+    earlier = sorted(p for p in UNIVERSE_DIR.glob("*.json") if p.stem < season)
+    if not earlier:
+        # 寧可失敗不發布，也不要默默重選——重選會讓玩家的怪獸憑空消失。
+        raise FileNotFoundError(f"{season} 沒有可沿用的前一季名單")
+    return json.loads(earlier[-1].read_text())
+
+
+def carry_over(season: str) -> list[str]:
+    """換季但不換成員：沿用前一季的名單與排名，並存成本季的名單檔。"""
+    prev = previous_roster(season)
+    frozen_path(season).write_text(json.dumps({
+        **prev, "season": season, "carried_from": prev["season"],
+    }, ensure_ascii=False, indent=2) + "\n")
+    return prev["symbols"]
+
+
 def resolve_season(season: str, caps: dict[str, float], size: int,
                    market_date: str, provider: str = "top_market_cap",
                    refreeze: bool = False) -> tuple[list[str], bool]:
@@ -81,9 +104,9 @@ def resolve_season(season: str, caps: dict[str, float], size: int,
     避免玩家的怪獸今天在圖鑑、明天消失。實測 2026/08/06 與 08/12 相隔六天，
     純市值排名就已經換掉一檔（合庫金掉出、瑞昱進榜）。
 
-    **凍結日由執行日決定**：想以某一天的收盤名單開賽季，就在那天執行管線
-    （或帶 refreeze 重跑）。檔案記錄的是 `market_date`（市場資料日）而非
-    系統日期，兩者在收盤後跨日執行時會不同。
+    哪一季要重選、用哪天的收盤，由呼叫端依 `refresh_plan()` 決定；換季不等於換成員，
+    沒有指定重選的賽季走 `carry_over()`。檔案記錄的是 `market_date`（市場資料日）
+    而非系統日期，兩者在收盤後跨日執行時會不同。
 
     稀有度是世代內市值排名，因此排名順序也一併凍結，不隨股價每日重排。
     回傳 (名單, 是否為本次凍結)。
@@ -99,8 +122,8 @@ def resolve_season(season: str, caps: dict[str, float], size: int,
         "provider": provider,
         "size": len(symbols),
         "market_date": market_date,
-        "note": "名單與排名以 market_date 當日收盤市值凍結，整季不變；"
-                "稀有度依此排名切分金字塔。要改用別的日期，於該日執行管線並帶 --refreeze。",
+        "note": "名單與排名以 market_date 當日收盤市值凍結；稀有度依此排名切分金字塔。"
+                "之後的賽季沿用這份，直到 data/season_roster.json 指定重選。",
         "symbols": symbols,
     }, ensure_ascii=False, indent=2) + "\n")
     return symbols, True

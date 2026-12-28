@@ -92,10 +92,11 @@
     },
     {
       "id": "universe_freeze", "category": "選股", "name": "名單凍結",
-      "definition": "名單與排名於指定日期的收盤市值凍結，整季不變。稀有度依此排名切金字塔",
-      "sources": ["data/universe/{賽季}.json"],
-      "status": "locked", "decided_on": "2026-08-12",
-      "implemented_in": "src/universe.py resolve_season",
+      "definition": "名單與排名於指定日期的收盤市值凍結，換季也沿用同一份，直到 Ming 指定更換；要重選的賽季與選股日列在 data/season_roster.json。稀有度依此排名切金字塔，跟著固定",
+      "sources": ["data/universe/{賽季}.json", "data/season_roster.json"],
+      "status": "locked", "decided_on": "2026-12-28",
+      "supersedes": "2026-08-12「整季不變」：每季開季時重新選股",
+      "implemented_in": "src/universe.py resolve_season、carry_over",
       "rationale": "實測六天內名單就會因市值波動換掉成員，浮動名單會讓玩家的怪獸憑空消失"
     },
     {
