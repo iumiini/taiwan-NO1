@@ -53,11 +53,19 @@ jobs:
       - name: 驗證輸出符合 Schema
         run: python3 tools/validate.py site/data
 
+      # 賽季名單必須進版控：漏了它，每晚都是全新容器、找不到名單檔就重新選股，
+      # 2026-S4 因此整季沒有真的凍結（9/30～12/24 成員換了 19 次）。
+      # 只有正式的 50 檔才存；手動用小檔數測試時不可把縮水的名單凍結成整季名單。
       - name: Commit
+        env:
+          SIZE: ${{ inputs.size || 50 }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/fundamentals site/data
+          if [ "$SIZE" = "50" ]; then
+            git add data/universe
+          fi
           if git diff --staged --quiet; then
             echo "無變動，略過 commit"
           else
