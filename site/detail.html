@@ -250,6 +250,24 @@ td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align:
 tr:last-child td { border-bottom: none; }
 .arrow { color: var(--text-faint); font-family: var(--mono); }
 .missing { color: var(--text-faint); font-style: italic; }
+.caption { margin: 0; color: var(--text-faint); font-size: var(--step--1); line-height: 1.7; }
+
+/* 窄螢幕：表格每列改成堆疊，不必橫向捲動。
+   名稱與數值同一行，說明另起一行。 */
+@media (max-width: 560px) {
+  .tablewrap { overflow-x: visible; }
+  .tablewrap table { min-width: 0; }
+  .tablewrap thead, .tablewrap .arrow { display: none; }
+  .tablewrap tbody tr {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.1rem 1rem;
+    padding: 0.75rem 0; border-bottom: 1px solid var(--line-soft);
+  }
+  .tablewrap tbody tr:first-child { padding-top: 0; }
+  .tablewrap tbody tr:last-child { border-bottom: none; padding-bottom: 0; }
+  .tablewrap td { padding: 0; border-bottom: none; }
+  .tablewrap .src { color: var(--text-dim); font-size: var(--step--1); }
+  .tablewrap .desc { grid-column: 1 / -1; color: var(--text-dim); font-size: var(--step--1); }
+}
 
 .moves { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 0.75rem; }
 .move { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--stat-ink); border-radius: 8px; padding: 0.9rem 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; }
@@ -296,10 +314,10 @@ const SNAPSHOT = {
   "meta": {
     "generation": 1,
     "season": "2026-S4",
-    "market_date": "2026-10-15",
-    "settled_at": "2026-10-15T19:00:00+08:00",
-    "fiscal_period": "2026Q2",
-    "stats_as_of": "2026-10-15"
+    "market_date": "2026-12-24",
+    "settled_at": "2026-12-24T19:00:00+08:00",
+    "fiscal_period": "2026Q3",
+    "stats_as_of": "2026-12-24"
   },
   "balance": {
     "status": "draft"
@@ -314,9 +332,9 @@ const SNAPSHOT = {
     "bst": 600,
     "base_stats": {
       "hp": 146,
-      "atk": 146,
-      "matk": 73,
-      "def": 132,
+      "atk": 132,
+      "matk": 102,
+      "def": 117,
       "mdef": 88,
       "spd": 15
     },
@@ -365,37 +383,40 @@ const SNAPSHOT = {
     },
     "industry": "半導體業",
     "source_metrics": {
-      "market_cap": 63274982963480,
-      "shares_outstanding": 25932370067.0,
-      "revenue_monthly": 511857399000.0,
-      "revenue_yoy": 54.65,
-      "eps": 49.33,
-      "debt_ratio": 30.94,
-      "turnover_ratio": 1.74,
-      "volatility_60d": 31.3,
-      "book_value_per_share": 248.05
+      "market_cap": 54976613736400,
+      "shares_outstanding": 25932364970.0,
+      "revenue_monthly": 561906541000.0,
+      "revenue_yoy": 63.53,
+      "eps": 78.75,
+      "debt_ratio": 29.94,
+      "turnover_ratio": 4.28,
+      "volatility_60d": 43.42,
+      "book_value_per_share": 269.85
     }
   },
   "daily": {
     "symbol": "2330",
     "price": {
-      "open": 2420,
-      "high": 2450,
-      "low": 2420,
-      "close": 2440,
-      "change_percent": -2.01,
-      "volume": 58486711
+      "open": 2100,
+      "high": 2140,
+      "low": 2095,
+      "close": 2120,
+      "change_percent": 2.66,
+      "volume": 14879244,
+      "turnover_value": 31465122842
     },
     "moving_averages": {
-      "ma5": 2502.0,
-      "ma20": 2489.25,
-      "ma60": 2421.0,
-      "ma240": 2028.71
+      "ma5": 2130.0,
+      "ma20": 2147.25,
+      "ma60": 2281.75,
+      "ma240": 2181.6
     },
-    "weather": [],
+    "weather": [
+      "depressed"
+    ],
     "aura": {
-      "quadrant": "true_weak",
-      "volume_ratio": 2.31,
+      "quadrant": "phantom_surge",
+      "volume_ratio": 0.43,
       "awakening_omen": false
     },
     "net_value_shield": {
@@ -403,34 +424,39 @@ const SNAPSHOT = {
       "amount": 0
     },
     "valuation": {
-      "pe": 28.28,
-      "pb": 9.84,
-      "dividend_yield": 0.9,
+      "pe": 21.58,
+      "pb": 7.86,
+      "dividend_yield": 1.04,
       "pe_tag": "fair",
-      "market_cap": 63274982963480,
-      "as_of": "2026-10-15",
+      "market_cap": 54976613736400,
+      "as_of": "2026-12-24",
       "dividend_year": 114,
-      "fiscal_period": "115/2"
+      "fiscal_period": "115/3"
     },
     "capture": {
-      "cost": 24400,
-      "rate_modifier": 1.3,
+      "cost": 21200,
+      "rate_modifier": 1.0,
       "iv_range": {
-        "min": 0,
-        "max": 15
+        "min": 5,
+        "max": 25
       }
     },
     "encounter_weight": 1.0,
     "special_state": null,
     "multipliers": {
       "crit_rate": 0.1,
-      "damage_taken": 1.0
+      "damage_taken": 0.85,
+      "atk": 0.95,
+      "matk": 0.95,
+      "def": 0.95,
+      "mdef": 0.95,
+      "spd": 0.95
     },
     "kd": {
-      "k": 28.41,
-      "d": 49.62,
+      "k": 61.53,
+      "d": 55.12,
       "cross": null,
-      "shield": false
+      "shield": true
     }
   }
 };
@@ -488,6 +514,8 @@ const money = n => {
 };
 const pct  = n => n == null ? null : (n > 0 ? "+" : "") + n.toFixed(2) + "%";
 const num  = (n, d = 2) => n == null ? null : n.toLocaleString("zh-TW", { minimumFractionDigits: d, maximumFractionDigits: d });
+// 股價照實際檔位顯示：56.4 不能四捨五入成 56。
+const price = n => n == null ? null : n.toLocaleString("zh-TW", { maximumFractionDigits: 2 });
 const esc  = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const dash = v => v == null ? '<span class="missing">未公布</span>' : v;
 
@@ -598,6 +626,36 @@ function drawRadar(canvas, stats) {
   });
 }
 
+/* 財報的每股盈餘是「年初至該季」的累計值，不是單季，要照實標明。
+   m.fiscal_period 是整份名單最新的一季；個股若還沒公布到那一季就不寫死季別。 */
+function epsPeriod(period, valuationPeriod) {
+  const [, year, q] = /^(\d{4})Q([1-4])$/.exec(period || "") || [];
+  if (!year) return "最新一期財報累計";
+  if (valuationPeriod && valuationPeriod !== `${year - 1911}/${q}`) return "最新一期財報累計";
+  return year + " " + ["第一季", "上半年累計", "前三季累計", "全年"][q - 1];
+}
+
+/* 形狀說明由六圍推導，換哪一隻都成立。只描述點數落在哪裡，不推測原因。 */
+function shapeNote(name, stats) {
+  const keys = Object.keys(STAT_META);
+  const sorted = keys.map(k => stats[k]).sort((a, b) => b - a);
+  const list = ks => ks.map(k => `${STAT_META[k].name}（${stats[k]}）`).join("、");
+  const high = keys.filter(k => stats[k] >= sorted[1]).sort((a, b) => stats[b] - stats[a]);
+  const low  = keys.filter(k => stats[k] === sorted[5]);
+  if (high.length + low.length > keys.length) return `${esc(name)}的六項能力相當平均。`;
+  return `${esc(name)}的點數最集中在${list(high)}，最少的是${list(low)}`
+       + `——${low.map(k => `${STAT_META[k].name}看的是${STAT_META[k].from}`).join("，")}。`;
+}
+
+/* 證交所本益比用近四季每股盈餘，和財報的年初至今累計值不同。
+   兩個數字並列時要說清楚，否則讀者拿股價除以累計值會對不上。 */
+function peNote(name, close, pe, eps, period) {
+  const lead = `貴不貴看的是本益比，不是股價。${esc(name)}一股 ${price(close)} 元，`;
+  const cum = eps != null ? `上方「牠為什麼長這樣」的每股盈餘 ${num(eps)} 元是 ${period}，期間不同，直接相除不會等於本益比。` : "";
+  if (!(pe > 0)) return lead + "目前沒有本益比可看（近四季每股盈餘不是正數時，證交所不計算）。" + cum;
+  return lead + `本益比 ${num(pe)} 倍，等於用近四季每股盈餘約 ${num(close / pe)} 元去換算。` + cum;
+}
+
 // settled_at 帶 +08:00 時區，用 Date 解析會被轉成瀏覽器所在時區顯示，
 // 台北時間 19:00 在別的時區就變成別的數字。直接從字串取時分。
 const hhmm = iso => (iso || "").slice(11, 16);
@@ -618,6 +676,8 @@ function render(data) {
   const tag = PE_TAG[d.valuation.pe_tag];
 
   // 遊戲規則數值尚未定案時，逐區標示暫定，與真實財報數字區隔。
+  const epsLabel = epsPeriod(m.fiscal_period, d.valuation.fiscal_period);
+  const hasShield = d.net_value_shield.tier !== "none";
   const draft = (data.balance?.status ?? "draft") !== "locked";
   const P = draft ? ' <span class="prov">暫定</span>' : "";
 
@@ -632,16 +692,16 @@ function render(data) {
 
   const mapping = [
     ["hp",   "月營收",         money(sm.revenue_monthly) ? money(sm.revenue_monthly) + " 元" : null],
-    ["atk",  "每股盈餘",       sm.eps != null ? num(sm.eps) + " 元" : null],
+    ["atk",  `每股盈餘（${epsLabel}）`, sm.eps != null ? num(sm.eps) + " 元" : null],
     ["matk", "營收年增率",     pct(sm.revenue_yoy)],
     ["def",  "負債比",         sm.debt_ratio != null ? num(sm.debt_ratio) + "%" : null],
     ["mdef", "波動率／殖利率", sm.volatility_60d != null ? num(sm.volatility_60d) + "% ／ " + num(d.valuation.dividend_yield) + "%" : null],
-    ["spd",  "週轉率",         sm.turnover_ratio != null ? num(sm.turnover_ratio) + "%" : null]
+    ["spd",  "月週轉率",       sm.turnover_ratio != null ? num(sm.turnover_ratio) + "%" : null]
   ].map(([k, label, val]) => `<tr>
       <td>${STAT_META[k].name}</td>
       <td class="n" style="color:var(--stat-ink);font-weight:700">${s.base_stats[k]}</td>
       <td class="arrow">←</td>
-      <td>${label}</td>
+      <td class="src">${label}</td>
       <td class="n">${dash(val)}</td>
     </tr>`).join("");
 
@@ -696,9 +756,10 @@ function render(data) {
           <canvas id="radar" aria-label="六圍雷達圖"></canvas>
           <div class="statlist">${statRows}</div>
         </div>
+        <p class="caption">六圍是和本季名單內的公司相比，不是全台股的絕對分數。總點數 ${s.bst} 由稀有度決定，稀有度由市值排名決定，兩者都不是投資評價。</p>
         <details class="fold">
           <summary>形狀怎麼看</summary>
-          <p class="note">同稀有度的怪獸總點數相同，差別只在形狀。台積電把點數壓在生命與物攻，速度只有 ${s.base_stats.spd} —— 週轉率 ${num(sm.turnover_ratio)}%，大戶抱著不動，股性最慢。</p>
+          <p class="note">同稀有度的怪獸總點數相同，差別只在形狀。${shapeNote(s.name, s.base_stats)}</p>
         </details>
       </div>
 
@@ -708,7 +769,7 @@ function render(data) {
         </div>
       <div class="today">
         <div class="tile">
-          <span class="v num ${dir}">${num(d.price.close, 0)}</span>
+          <span class="v num ${dir}">${price(d.price.close)}</span>
           <span class="n">收盤　<span class="${dir} num">${pct(d.price.change_percent)}</span></span>
         </div>
         <div class="tile">
@@ -761,17 +822,17 @@ function render(data) {
       <div class="card tablewrap">
         <table>
           <tbody>
-            <tr><td>市值</td><td class="n">${money(sm.market_cap)} 元</td><td>世代內排名第 ${s.rarity_rank} —— 決定稀有度</td></tr>
-            <tr><td>已發行股數</td><td class="n">${money(sm.shares_outstanding)} 股</td><td>市值 ＝ 股數 × 收盤價</td></tr>
-            <tr><td>每股淨值</td><td class="n">${dash(num(sm.book_value_per_share))} 元</td><td>拆解價值，淨值盾的厚度來源</td></tr>
-            <tr><td>本益比</td><td class="n">${num(d.valuation.pe)}</td><td>${tag.hint}</td></tr>
-            <tr><td>股價淨值比</td><td class="n">${num(d.valuation.pb)}</td><td>高於門檻，因此沒有淨值盾</td></tr>
-            <tr><td>殖利率</td><td class="n">${num(d.valuation.dividend_yield)}%</td><td>魔防的來源之一</td></tr>
-            <tr><td>年化波動率</td><td class="n">${num(sm.volatility_60d)}%</td><td>近 60 日，數值越低魔防越高</td></tr>
+            <tr><td>市值</td><td class="n">${money(sm.market_cap)} 元</td><td class="desc">世代內排名第 ${s.rarity_rank} —— 決定稀有度</td></tr>
+            <tr><td>已發行股數</td><td class="n">${money(sm.shares_outstanding)} 股</td><td class="desc">市值 ＝ 股數 × 收盤價</td></tr>
+            <tr><td>每股淨值</td><td class="n">${dash(num(sm.book_value_per_share))} 元</td><td class="desc">拆解價值，淨值盾的厚度來源</td></tr>
+            <tr><td>本益比</td><td class="n">${num(d.valuation.pe)}</td><td class="desc">${tag.hint}</td></tr>
+            <tr><td>股價淨值比</td><td class="n">${num(d.valuation.pb)}</td><td class="desc">${hasShield ? `低於門檻，因此有${SHIELD[d.net_value_shield.tier]}` : "高於門檻，因此沒有淨值盾"}</td></tr>
+            <tr><td>殖利率</td><td class="n">${num(d.valuation.dividend_yield)}%</td><td class="desc">${d.valuation.dividend_year ? `民國 ${d.valuation.dividend_year} 年度現金股利 ÷ 股價，` : ""}魔防的來源之一</td></tr>
+            <tr><td>年化波動率</td><td class="n">${num(sm.volatility_60d)}%</td><td class="desc">近 60 日，數值越低魔防越高</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note" style="margin-top:1.1rem">貴不貴看的是本益比，不是股價。台積電一股 ${num(d.price.close, 0)} 元，本益比 ${num(d.valuation.pe)} 倍 —— 你付的是價格，牠的實力來自每股盈餘 ${num(sm.eps)} 元。兩者的落差就是人氣稅。</p>
+      <p class="note" style="margin-top:1.1rem">${peNote(s.name, d.price.close, d.valuation.pe, sm.eps, epsLabel)}</p>
       </div>
     </details>
 
@@ -796,7 +857,7 @@ function render(data) {
       <div class="today">
         <div class="tile">
           <span class="v num">${d.capture.cost.toLocaleString("zh-TW")}</span>
-          <span class="n">收服成本　收盤價 × 10</span>
+          <span class="n">收服成本　收盤價 × 10，遊戲貨幣、不是投資金額</span>
         </div>
         <div class="tile">
           <span class="v num">×${d.capture.rate_modifier}</span>
