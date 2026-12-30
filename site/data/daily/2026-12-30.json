@@ -1,0 +1,3308 @@
+{
+  "schema_version": "0.1.0",
+  "market_date": "2026-12-30",
+  "settled_at": "2026-12-30T19:00:00+08:00",
+  "generation": 1,
+  "season": "2026-S4",
+  "world": {
+    "index": {
+      "symbol": "IX0001",
+      "name": "發行量加權股價指數",
+      "close": 39075.91,
+      "change_percent": 0.78
+    },
+    "weather": "normal",
+    "business_light": null
+  },
+  "monsters": [
+    {
+      "symbol": "2330",
+      "price": {
+        "open": 2135,
+        "high": 2180,
+        "low": 2130,
+        "close": 2175,
+        "change_percent": 1.64,
+        "volume": 17017532,
+        "turnover_value": 36676243106
+      },
+      "moving_averages": {
+        "ma5": 2124.0,
+        "ma20": 2132.0,
+        "ma60": 2264.58,
+        "ma240": 2189.25
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.57,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 22.14,
+        "pb": 8.06,
+        "dividend_yield": 1.01,
+        "pe_tag": "fair",
+        "market_cap": 56402893809750,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 21750,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 1.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 72.16,
+        "d": 64.68,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2454",
+      "price": {
+        "open": 3655,
+        "high": 3720,
+        "low": 3620,
+        "close": 3720,
+        "change_percent": 1.22,
+        "volume": 3383400,
+        "turnover_value": 12451313810
+      },
+      "moving_averages": {
+        "ma5": 3579.0,
+        "ma20": 3658.25,
+        "ma60": 3928.58,
+        "ma240": 3311.9
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.39,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 59.84,
+        "pb": 12.77,
+        "dividend_yield": 1.44,
+        "pe_tag": "popular",
+        "market_cap": 5970316934040,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 37200,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 1.13,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 59.52,
+        "d": 56.08,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2317",
+      "price": {
+        "open": 227,
+        "high": 227.5,
+        "low": 224,
+        "close": 225.5,
+        "change_percent": -1.53,
+        "volume": 16448970,
+        "turnover_value": 3709094881
+      },
+      "moving_averages": {
+        "ma5": 224.4,
+        "ma20": 219.07,
+        "ma60": 230.67,
+        "ma240": 236.62
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.57,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 13.64,
+        "pb": 1.6,
+        "dividend_yield": 3.18,
+        "pe_tag": "fair",
+        "market_cap": 3174080835074,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 2255.0,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 0.47,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 83.82,
+        "d": 80.01,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2308",
+      "price": {
+        "open": 1085,
+        "high": 1105,
+        "low": 1060,
+        "close": 1090,
+        "change_percent": -0.91,
+        "volume": 7207665,
+        "turnover_value": 7805120295
+      },
+      "moving_averages": {
+        "ma5": 1052.0,
+        "ma20": 1055.0,
+        "ma60": 1285.08,
+        "ma240": 1615.44
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.51,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 32.73,
+        "pb": 8.9,
+        "dividend_yield": 1.06,
+        "pe_tag": "popular",
+        "market_cap": 2831322228610,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 10900,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 73.04,
+        "d": 66.28,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "3711",
+      "price": {
+        "open": 512,
+        "high": 516,
+        "low": 503,
+        "close": 514,
+        "change_percent": -1.15,
+        "volume": 7915231,
+        "turnover_value": 4036903629
+      },
+      "moving_averages": {
+        "ma5": 507.3,
+        "ma20": 525.85,
+        "ma60": 589.52,
+        "ma240": 522.98
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.47,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 29.51,
+        "pb": 5.37,
+        "dividend_yield": 1.28,
+        "pe_tag": "fair",
+        "market_cap": 2306877870902,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 5140,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.45,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 51.6,
+        "d": 54.21,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "2881",
+      "price": {
+        "open": 124.5,
+        "high": 128.5,
+        "low": 124.5,
+        "close": 128,
+        "change_percent": 1.19,
+        "volume": 9561912,
+        "turnover_value": 1211076092
+      },
+      "moving_averages": {
+        "ma5": 125.4,
+        "ma20": 126.2,
+        "ma60": 143.76,
+        "ma240": 119.67
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.42,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "silver",
+        "amount": 1
+      },
+      "valuation": {
+        "pe": 12.7,
+        "pb": 1.49,
+        "dividend_yield": 3.32,
+        "pe_tag": "fair",
+        "market_cap": 1792942713856,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1280,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.46,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 62.07,
+        "d": 61.27,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "1303",
+      "price": {
+        "open": 188.5,
+        "high": 194,
+        "low": 185,
+        "close": 194,
+        "change_percent": 2.11,
+        "volume": 45350763,
+        "turnover_value": 8601196253
+      },
+      "moving_averages": {
+        "ma5": 186.3,
+        "ma20": 214.53,
+        "ma60": 258.78,
+        "ma240": 162.33
+      },
+      "weather": [
+        "excited"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.58,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 18.15,
+        "pb": 2.89,
+        "dividend_yield": 0.41,
+        "pe_tag": "fair",
+        "market_cap": 1538579388266,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1940,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 2.83,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85
+      },
+      "kd": {
+        "k": 33.54,
+        "d": 29.98,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2882",
+      "price": {
+        "open": 93.8,
+        "high": 95.4,
+        "low": 93.8,
+        "close": 94.7,
+        "change_percent": 0.42,
+        "volume": 9639899,
+        "turnover_value": 912605393
+      },
+      "moving_averages": {
+        "ma5": 94.32,
+        "ma20": 94.91,
+        "ma60": 105.1,
+        "ma240": 92.61
+      },
+      "weather": [
+        "excited"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.33,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "silver",
+        "amount": 6
+      },
+      "valuation": {
+        "pe": 11.12,
+        "pb": 1.35,
+        "dividend_yield": 3.7,
+        "pe_tag": "undervalued",
+        "market_cap": 1389174199122,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 947.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.63,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0
+      },
+      "kd": {
+        "k": 66.25,
+        "d": 67.29,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "2412",
+      "price": {
+        "open": 172,
+        "high": 175,
+        "low": 171.5,
+        "close": 175,
+        "change_percent": 1.74,
+        "volume": 14572096,
+        "turnover_value": 2531023252
+      },
+      "moving_averages": {
+        "ma5": 171.1,
+        "ma20": 168.78,
+        "ma60": 161.52,
+        "ma240": 143.43
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "true_surge",
+        "volume_ratio": 1.06,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 32.11,
+        "pb": 3.59,
+        "dividend_yield": 2.97,
+        "pe_tag": "popular",
+        "market_cap": 1357553145375,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1750,
+        "rate_modifier": 0.7,
+        "iv_range": {
+          "min": 15,
+          "max": 30
+        }
+      },
+      "encounter_weight": 0.84,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 65.66,
+        "d": 58.31,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2382",
+      "price": {
+        "open": 287,
+        "high": 289,
+        "low": 283.5,
+        "close": 289,
+        "change_percent": -1.03,
+        "volume": 9080091,
+        "turnover_value": 2594378802
+      },
+      "moving_averages": {
+        "ma5": 292.4,
+        "ma20": 276.05,
+        "ma60": 292.57,
+        "ma240": 313.72
+      },
+      "weather": [
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.68,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 11.79,
+        "pb": 3.44,
+        "dividend_yield": 5.4,
+        "pe_tag": "undervalued",
+        "market_cap": 1187104327848,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 2890,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 86.48,
+        "d": 85.11,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2383",
+      "price": {
+        "open": 3400,
+        "high": 3420,
+        "low": 3275,
+        "close": 3415,
+        "change_percent": -1.44,
+        "volume": 2199355,
+        "turnover_value": 7353629480
+      },
+      "moving_averages": {
+        "ma5": 3281.0,
+        "ma20": 3751.0,
+        "ma60": 4262.0,
+        "ma240": 4130.17
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.52,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 36.58,
+        "pb": 16.66,
+        "dividend_yield": 0.73,
+        "pe_tag": "popular",
+        "market_cap": 1223666604310,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 34150,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 3.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 27.8,
+        "d": 25.81,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2891",
+      "price": {
+        "open": 57.5,
+        "high": 58.9,
+        "low": 57.4,
+        "close": 58.3,
+        "change_percent": 1.57,
+        "volume": 51203086,
+        "turnover_value": 2986706519
+      },
+      "moving_averages": {
+        "ma5": 56.6,
+        "ma20": 58.21,
+        "ma60": 67.49,
+        "ma240": 61.57
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.42,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 14.15,
+        "pb": 1.61,
+        "dividend_yield": 4.29,
+        "pe_tag": "fair",
+        "market_cap": 1147106882590,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 583.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.32,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 77.18,
+        "d": 61.01,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2303",
+      "price": {
+        "open": 84,
+        "high": 84.4,
+        "low": 82.8,
+        "close": 84,
+        "change_percent": -0.94,
+        "volume": 35706937,
+        "turnover_value": 2982916919
+      },
+      "moving_averages": {
+        "ma5": 82.96,
+        "ma20": 85.97,
+        "ma60": 104.32,
+        "ma240": 104.01
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.46,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 12.41,
+        "pb": 2.24,
+        "dividend_yield": 3.11,
+        "pe_tag": "fair",
+        "market_cap": 1058115448320,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 840,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.25,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 51.04,
+        "d": 52.69,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "3017",
+      "price": {
+        "open": 2550,
+        "high": 2550,
+        "low": 2385,
+        "close": 2440,
+        "change_percent": -2.79,
+        "volume": 2144944,
+        "turnover_value": 5222896150
+      },
+      "moving_averages": {
+        "ma5": 2365.0,
+        "ma20": 2496.0,
+        "ma60": 2817.42,
+        "ma240": 2489.5
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.67,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 26.97,
+        "pb": 14.31,
+        "dividend_yield": 0.86,
+        "pe_tag": "fair",
+        "market_cap": 962527801080,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 24400,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.03,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 55.39,
+        "d": 49.96,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2408",
+      "price": {
+        "open": 278,
+        "high": 285,
+        "low": 270.5,
+        "close": 283.5,
+        "change_percent": -1.39,
+        "volume": 26944150,
+        "turnover_value": 7501733581
+      },
+      "moving_averages": {
+        "ma5": 277.5,
+        "ma20": 306.85,
+        "ma60": 372.01,
+        "ma240": 355.46
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.63,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 5.59,
+        "pb": 2.38,
+        "dividend_yield": 0.48,
+        "pe_tag": "undervalued",
+        "market_cap": 978133370949,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 2835.0,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.62,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 33.68,
+        "d": 31.55,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "6669",
+      "price": {
+        "open": 1605,
+        "high": 1650,
+        "low": 1570,
+        "close": 1650,
+        "change_percent": 0.61,
+        "volume": 1859679,
+        "turnover_value": 2973326520
+      },
+      "moving_averages": {
+        "ma5": 1619.0,
+        "ma20": 1544.25,
+        "ma60": 1704.42,
+        "ma240": 3774.31
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.38,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 14.56,
+        "pb": 5.13,
+        "dividend_yield": 9.95,
+        "pe_tag": "fair",
+        "market_cap": 963642073350,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 16500,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.81,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 80.51,
+        "d": 76.06,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2345",
+      "price": {
+        "open": 1675,
+        "high": 1705,
+        "low": 1625,
+        "close": 1705,
+        "change_percent": -0.29,
+        "volume": 2230366,
+        "turnover_value": 3731338450
+      },
+      "moving_averages": {
+        "ma5": 1627.0,
+        "ma20": 1648.5,
+        "ma60": 1668.17,
+        "ma240": 1883.65
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.39,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 23.34,
+        "pb": 11.62,
+        "dividend_yield": 0.88,
+        "pe_tag": "fair",
+        "market_cap": 956706014385,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 17050,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 47.62,
+        "d": 47.76,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "3037",
+      "price": {
+        "open": 623,
+        "high": 636,
+        "low": 596,
+        "close": 631,
+        "change_percent": 3.78,
+        "volume": 42997825,
+        "turnover_value": 26525124371
+      },
+      "moving_averages": {
+        "ma5": 577.0,
+        "ma20": 644.1,
+        "ma60": 829.1,
+        "ma240": 773.48
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "true_surge",
+        "volume_ratio": 1.34,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 32.66,
+        "pb": 5.83,
+        "dividend_yield": 0.31,
+        "pe_tag": "popular",
+        "market_cap": 1037283999296,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 6310,
+        "rate_modifier": 0.7,
+        "iv_range": {
+          "min": 15,
+          "max": 30
+        }
+      },
+      "encounter_weight": 1.86,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 44.73,
+        "d": 38.51,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2885",
+      "price": {
+        "open": 58,
+        "high": 59.5,
+        "low": 58,
+        "close": 59.4,
+        "change_percent": 1.02,
+        "volume": 10076838,
+        "turnover_value": 596075433
+      },
+      "moving_averages": {
+        "ma5": 58.26,
+        "ma20": 59.77,
+        "ma60": 65.65,
+        "ma240": 58.7
+      },
+      "weather": [
+        "excited"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.53,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 12.72,
+        "pb": 2.02,
+        "dividend_yield": 3.7,
+        "pe_tag": "fair",
+        "market_cap": 838183423948,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 594.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.27,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85
+      },
+      "kd": {
+        "k": 72.21,
+        "d": 64.53,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "3443",
+      "price": {
+        "open": 6705,
+        "high": 6945,
+        "low": 6440,
+        "close": 6855,
+        "change_percent": 3.47,
+        "volume": 1539406,
+        "turnover_value": 10296370130
+      },
+      "moving_averages": {
+        "ma5": 6396.0,
+        "ma20": 6474.5,
+        "ma60": 6928.0,
+        "ma240": 4834.44
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.61,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 138.48,
+        "pb": 58.4,
+        "dividend_yield": 0.29,
+        "pe_tag": "popular",
+        "market_cap": 918651649905,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 68550,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 2.17,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 60.14,
+        "d": 56.89,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2887",
+      "price": {
+        "open": 31.6,
+        "high": 31.6,
+        "low": 31,
+        "close": 31.5,
+        "change_percent": -0.47,
+        "volume": 33093823,
+        "turnover_value": 1036281707
+      },
+      "moving_averages": {
+        "ma5": 31.61,
+        "ma20": 31.5,
+        "ma60": 36.9,
+        "ma240": 31.29
+      },
+      "weather": [],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.5,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "silver",
+        "amount": 11
+      },
+      "valuation": {
+        "pe": 10.61,
+        "pb": 1.16,
+        "dividend_yield": 3.49,
+        "pe_tag": "undervalued",
+        "market_cap": 791124452906,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 315.0,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 0.33,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 0.85
+      },
+      "kd": {
+        "k": 82.99,
+        "d": 77.12,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "3653",
+      "price": {
+        "open": 5515,
+        "high": 5570,
+        "low": 5230,
+        "close": 5570,
+        "change_percent": 1.0,
+        "volume": 970288,
+        "turnover_value": 5276747405
+      },
+      "moving_averages": {
+        "ma5": 5122.0,
+        "ma20": 5056.75,
+        "ma60": 5559.0,
+        "ma240": 4376.52
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.69,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 102.03,
+        "pb": 30.42,
+        "dividend_yield": 0.39,
+        "pe_tag": "popular",
+        "market_cap": 819923818060,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 55700,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 1.61,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 70.42,
+        "d": 59.51,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2395",
+      "price": {
+        "open": 826,
+        "high": 843,
+        "low": 798,
+        "close": 805,
+        "change_percent": -3.94,
+        "volume": 3367613,
+        "turnover_value": 2735423432
+      },
+      "moving_averages": {
+        "ma5": 813.8,
+        "ma20": 718.3,
+        "ma60": 666.07,
+        "ma240": 516.7
+      },
+      "weather": [
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.68,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 40.76,
+        "pb": 11.17,
+        "dividend_yield": 1.39,
+        "pe_tag": "popular",
+        "market_cap": 702026022075,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 8050,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 0.33,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 1.0,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 79.76,
+        "d": 82.4,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "6505",
+      "price": {
+        "open": 76.5,
+        "high": 82.1,
+        "low": 76.2,
+        "close": 82.1,
+        "change_percent": 5.26,
+        "volume": 13807062,
+        "turnover_value": 1109081750
+      },
+      "moving_averages": {
+        "ma5": 77.0,
+        "ma20": 78.35,
+        "ma60": 91.0,
+        "ma240": 68.51
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.64,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "silver",
+        "amount": 3
+      },
+      "valuation": {
+        "pe": 10.77,
+        "pb": 1.42,
+        "dividend_yield": 1.46,
+        "pe_tag": "undervalued",
+        "market_cap": 782081287429,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 821.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.27,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 78.51,
+        "d": 61.07,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2327",
+      "price": {
+        "open": 334.5,
+        "high": 340,
+        "low": 329,
+        "close": 338.5,
+        "change_percent": -0.73,
+        "volume": 14051866,
+        "turnover_value": 4687324985
+      },
+      "moving_averages": {
+        "ma5": 329.7,
+        "ma20": 348.07,
+        "ma60": 428.32,
+        "ma240": 486.09
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.47,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 19.28,
+        "pb": 3.67,
+        "dividend_yield": 1.77,
+        "pe_tag": "fair",
+        "market_cap": 698368984387,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 3385.0,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 2.32,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 51.07,
+        "d": 47.32,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2884",
+      "price": {
+        "open": 36.2,
+        "high": 36.95,
+        "low": 36.05,
+        "close": 36.85,
+        "change_percent": 1.8,
+        "volume": 14596463,
+        "turnover_value": 534258269
+      },
+      "moving_averages": {
+        "ma5": 36.59,
+        "ma20": 38.05,
+        "ma60": 43.15,
+        "ma240": 37.24
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.45,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 16.02,
+        "pb": 1.87,
+        "dividend_yield": 3.8,
+        "pe_tag": "fair",
+        "market_cap": 653111360856,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 368.5,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.26,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 30.64,
+        "d": 31.84,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "2886",
+      "price": {
+        "open": 42.6,
+        "high": 43.15,
+        "low": 42.35,
+        "close": 43.15,
+        "change_percent": 1.29,
+        "volume": 42672219,
+        "turnover_value": 1825488155
+      },
+      "moving_averages": {
+        "ma5": 42.69,
+        "ma20": 45.35,
+        "ma60": 49.97,
+        "ma240": 45.05
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.72,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 16.16,
+        "pb": 1.57,
+        "dividend_yield": 4.06,
+        "pe_tag": "fair",
+        "market_cap": 640060272868,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 431.5,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.58,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 22.91,
+        "d": 21.93,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "6446",
+      "price": {
+        "open": 1435,
+        "high": 1450,
+        "low": 1400,
+        "close": 1425,
+        "change_percent": -2.4,
+        "volume": 2704279,
+        "turnover_value": 3852898055
+      },
+      "moving_averages": {
+        "ma5": 1443.0,
+        "ma20": 1308.75,
+        "ma60": 1245.25,
+        "ma240": 1013.5
+      },
+      "weather": [
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.9,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 65.04,
+        "pb": 14.43,
+        "dividend_yield": 0.18,
+        "pe_tag": "popular",
+        "market_cap": 602988231300,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 14250,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.59,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 85.62,
+        "d": 80.66,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2357",
+      "price": {
+        "open": 792,
+        "high": 805,
+        "low": 788,
+        "close": 800,
+        "change_percent": -0.99,
+        "volume": 2254469,
+        "turnover_value": 1797732498
+      },
+      "moving_averages": {
+        "ma5": 790.6,
+        "ma20": 773.85,
+        "ma60": 857.72,
+        "ma240": 739.93
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.79,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 9.6,
+        "pb": 1.69,
+        "dividend_yield": 5.25,
+        "pe_tag": "undervalued",
+        "market_cap": 594208224000,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 8000,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 0.88,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 73.44,
+        "d": 68.83,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2059",
+      "price": {
+        "open": 6465,
+        "high": 6585,
+        "low": 6150,
+        "close": 6250,
+        "change_percent": -3.18,
+        "volume": 632865,
+        "turnover_value": 3991269860
+      },
+      "moving_averages": {
+        "ma5": 5864.0,
+        "ma20": 6173.25,
+        "ma60": 7963.0,
+        "ma240": 6967.06
+      },
+      "weather": [
+        "excited",
+        "tailwind",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "true_weak",
+        "volume_ratio": 1.13,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 23.09,
+        "pb": 13.1,
+        "dividend_yield": 0.82,
+        "pe_tag": "fair",
+        "market_cap": 595606700000,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 62500,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.53,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 0.9975,
+        "matk": 0.9975,
+        "def": 0.9975,
+        "mdef": 0.9975,
+        "spd": 0.9975
+      },
+      "kd": {
+        "k": 64.08,
+        "d": 47.52,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2603",
+      "price": {
+        "open": 259.5,
+        "high": 270.5,
+        "low": 259,
+        "close": 269.5,
+        "change_percent": 3.26,
+        "volume": 12510630,
+        "turnover_value": 3357340969
+      },
+      "moving_averages": {
+        "ma5": 259.7,
+        "ma20": 257.55,
+        "ma60": 255.28,
+        "ma240": 220.52
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "true_surge",
+        "volume_ratio": 1.25,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "gold",
+        "amount": 14
+      },
+      "valuation": {
+        "pe": 7.34,
+        "pb": 0.96,
+        "dividend_yield": 5.94,
+        "pe_tag": "undervalued",
+        "market_cap": 583479087422,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 2695.0,
+        "rate_modifier": 0.7,
+        "iv_range": {
+          "min": 15,
+          "max": 30
+        }
+      },
+      "encounter_weight": 1.39,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 81.85,
+        "d": 72.37,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "3008",
+      "price": {
+        "open": 4270,
+        "high": 4305,
+        "low": 4170,
+        "close": 4210,
+        "change_percent": -1.06,
+        "volume": 943339,
+        "turnover_value": 3996483140
+      },
+      "moving_averages": {
+        "ma5": 4048.0,
+        "ma20": 4152.25,
+        "ma60": 5002.83,
+        "ma240": 4054.1
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.68,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 24.26,
+        "pb": 2.88,
+        "dividend_yield": 1.9,
+        "pe_tag": "fair",
+        "market_cap": 550660409370,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 42100,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 3.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 56.24,
+        "d": 49.29,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2880",
+      "price": {
+        "open": 35.9,
+        "high": 36.5,
+        "low": 35.65,
+        "close": 36,
+        "change_percent": -0.55,
+        "volume": 36221054,
+        "turnover_value": 1300652452
+      },
+      "moving_averages": {
+        "ma5": 36.04,
+        "ma20": 39.0,
+        "ma60": 45.02,
+        "ma240": 38.93
+      },
+      "weather": [
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.59,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 15.38,
+        "pb": 2.01,
+        "dividend_yield": 4.03,
+        "pe_tag": "fair",
+        "market_cap": 506020850604,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 360,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 0.28,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 24.62,
+        "d": 20.0,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "3231",
+      "price": {
+        "open": 149,
+        "high": 149.5,
+        "low": 147,
+        "close": 149.5,
+        "change_percent": -0.99,
+        "volume": 17891984,
+        "turnover_value": 2651311141
+      },
+      "moving_averages": {
+        "ma5": 147.5,
+        "ma20": 151.7,
+        "ma60": 167.18,
+        "ma240": 157.15
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.72,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 10.05,
+        "pb": 1.92,
+        "dividend_yield": 3.68,
+        "pe_tag": "undervalued",
+        "market_cap": 512761416375,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1495.0,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.56,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 71.24,
+        "d": 63.76,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2890",
+      "price": {
+        "open": 32.3,
+        "high": 32.55,
+        "low": 31.9,
+        "close": 32.45,
+        "change_percent": 0.46,
+        "volume": 35505228,
+        "turnover_value": 1146147175
+      },
+      "moving_averages": {
+        "ma5": 32.31,
+        "ma20": 35.37,
+        "ma60": 40.16,
+        "ma240": 36.31
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.66,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 11.19,
+        "pb": 1.71,
+        "dividend_yield": 4.01,
+        "pe_tag": "undervalued",
+        "market_cap": 500449374996,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 324.5,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.65,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 12.89,
+        "d": 13.99,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "2301",
+      "price": {
+        "open": 228,
+        "high": 230,
+        "low": 224,
+        "close": 226,
+        "change_percent": -1.74,
+        "volume": 12871013,
+        "turnover_value": 2914609071
+      },
+      "moving_averages": {
+        "ma5": 217.5,
+        "ma20": 210.1,
+        "ma60": 229.34,
+        "ma240": 213.86
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.87,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 23.11,
+        "pb": 5.26,
+        "dividend_yield": 2.21,
+        "pe_tag": "fair",
+        "market_cap": 514400354438,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 2260,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.4,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 76.9,
+        "d": 73.08,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2883",
+      "price": {
+        "open": 28.85,
+        "high": 29.3,
+        "low": 28.65,
+        "close": 29.3,
+        "change_percent": 1.21,
+        "volume": 21176799,
+        "turnover_value": 615608923
+      },
+      "moving_averages": {
+        "ma5": 28.67,
+        "ma20": 28.63,
+        "ma60": 33.17,
+        "ma240": 27.5
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.5,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "silver",
+        "amount": 3
+      },
+      "valuation": {
+        "pe": 10.89,
+        "pb": 1.08,
+        "dividend_yield": 3.41,
+        "pe_tag": "undervalued",
+        "market_cap": 497356145518,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 293.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.53,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 89.53,
+        "d": 79.13,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2892",
+      "price": {
+        "open": 32.2,
+        "high": 32.65,
+        "low": 32.1,
+        "close": 32.35,
+        "change_percent": 0.47,
+        "volume": 15613166,
+        "turnover_value": 504815882
+      },
+      "moving_averages": {
+        "ma5": 32.39,
+        "ma20": 34.78,
+        "ma60": 38.64,
+        "ma240": 33.31
+      },
+      "weather": [
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.41,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 14.77,
+        "pb": 1.5,
+        "dividend_yield": 4.02,
+        "pe_tag": "fair",
+        "market_cap": 465175810828,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 323.5,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.6,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 10.31,
+        "d": 12.84,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "3045",
+      "price": {
+        "open": 126,
+        "high": 129.5,
+        "low": 125.5,
+        "close": 129,
+        "change_percent": 2.38,
+        "volume": 7072730,
+        "turnover_value": 906555249
+      },
+      "moving_averages": {
+        "ma5": 126.0,
+        "ma20": 126.33,
+        "ma60": 127.53,
+        "ma240": 116.15
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.7,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 23.45,
+        "pb": 4.44,
+        "dividend_yield": 3.67,
+        "pe_tag": "fair",
+        "market_cap": 480493464402,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1290,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.56,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 44.94,
+        "d": 34.09,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2379",
+      "price": {
+        "open": 920,
+        "high": 952,
+        "low": 905,
+        "close": 917,
+        "change_percent": 0.77,
+        "volume": 8765567,
+        "turnover_value": 8077189201
+      },
+      "moving_averages": {
+        "ma5": 880.6,
+        "ma20": 748.1,
+        "ma60": 747.9,
+        "ma240": 650.06
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "true_surge",
+        "volume_ratio": 1.29,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 31.7,
+        "pb": 8.64,
+        "dividend_yield": 2.73,
+        "pe_tag": "popular",
+        "market_cap": 472725091797,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 9170,
+        "rate_modifier": 0.7,
+        "iv_range": {
+          "min": 15,
+          "max": 30
+        }
+      },
+      "encounter_weight": 1.3,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 89.17,
+        "d": 83.93,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2344",
+      "price": {
+        "open": 98.7,
+        "high": 101.5,
+        "low": 97.2,
+        "close": 101.5,
+        "change_percent": 0.0,
+        "volume": 39034663,
+        "turnover_value": 3896212496
+      },
+      "moving_averages": {
+        "ma5": 99.52,
+        "ma20": 105.47,
+        "ma60": 128.73,
+        "ma240": 136.81
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.58,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 6.54,
+        "pb": 2.2,
+        "dividend_yield": 0.49,
+        "pe_tag": "undervalued",
+        "market_cap": 479129816403,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1015.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 2.78,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 41.29,
+        "d": 43.23,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "1216",
+      "price": {
+        "open": 77,
+        "high": 78.5,
+        "low": 77,
+        "close": 78,
+        "change_percent": 1.43,
+        "volume": 6555664,
+        "turnover_value": 511340637
+      },
+      "moving_averages": {
+        "ma5": 77.16,
+        "ma20": 77.25,
+        "ma60": 77.65,
+        "ma240": 75.01
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.78,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 18.48,
+        "pb": 3.06,
+        "dividend_yield": 3.85,
+        "pe_tag": "fair",
+        "market_cap": 443197202838,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 780,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.55,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 41.08,
+        "d": 33.43,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "7769",
+      "price": {
+        "open": 2515,
+        "high": 2530,
+        "low": 2430,
+        "close": 2490,
+        "change_percent": -2.54,
+        "volume": 384695,
+        "turnover_value": 952742700
+      },
+      "moving_averages": {
+        "ma5": 2469.0,
+        "ma20": 2835.0,
+        "ma60": 3965.92,
+        "ma240": 5115.71
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.41,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 21.82,
+        "pb": 7.09,
+        "dividend_yield": 2.61,
+        "pe_tag": "fair",
+        "market_cap": 448025700000,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 24900,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 1.11,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 1.0,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 27.11,
+        "d": 28.44,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "5880",
+      "price": {
+        "open": 24.3,
+        "high": 24.45,
+        "low": 24.2,
+        "close": 24.45,
+        "change_percent": 0.62,
+        "volume": 8781913,
+        "turnover_value": 213932713
+      },
+      "moving_averages": {
+        "ma5": 24.4,
+        "ma20": 25.26,
+        "ma60": 26.77,
+        "ma240": 24.97
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.76,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "silver",
+        "amount": 1
+      },
+      "valuation": {
+        "pe": 15.88,
+        "pb": 1.34,
+        "dividend_yield": 4.29,
+        "pe_tag": "fair",
+        "market_cap": 392983880240,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 244.5,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.23,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 17.55,
+        "d": 16.51,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "2360",
+      "price": {
+        "open": 946,
+        "high": 946,
+        "low": 910,
+        "close": 940,
+        "change_percent": 0.64,
+        "volume": 1473269,
+        "turnover_value": 1371951254
+      },
+      "moving_averages": {
+        "ma5": 905.0,
+        "ma20": 1041.55,
+        "ma60": 1434.08,
+        "ma240": 1746.45
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.42,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 23.17,
+        "pb": 10.32,
+        "dividend_yield": 2.07,
+        "pe_tag": "fair",
+        "market_cap": 399730997480,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 9400,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 1.69,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 31.93,
+        "d": 28.14,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "1301",
+      "price": {
+        "open": 59.6,
+        "high": 60.6,
+        "low": 59.2,
+        "close": 60.2,
+        "change_percent": 0.67,
+        "volume": 8617603,
+        "turnover_value": 518554000
+      },
+      "moving_averages": {
+        "ma5": 59.1,
+        "ma20": 58.8,
+        "ma60": 66.26,
+        "ma240": 55.84
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.31,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "gold",
+        "amount": 23
+      },
+      "valuation": {
+        "pe": 22.8,
+        "pb": 0.56,
+        "dividend_yield": 0.83,
+        "pe_tag": "fair",
+        "market_cap": 383217595016,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 602.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.89,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 77.45,
+        "d": 70.73,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "4904",
+      "price": {
+        "open": 101,
+        "high": 103,
+        "low": 100,
+        "close": 103,
+        "change_percent": 1.48,
+        "volume": 13233597,
+        "turnover_value": 1344509568
+      },
+      "moving_averages": {
+        "ma5": 101.7,
+        "ma20": 103.65,
+        "ma60": 107.03,
+        "ma240": 100.23
+      },
+      "weather": [
+        "excited"
+      ],
+      "aura": {
+        "quadrant": "true_surge",
+        "volume_ratio": 1.78,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 24.64,
+        "pb": 4.13,
+        "dividend_yield": 3.7,
+        "pe_tag": "fair",
+        "market_cap": 371593651771,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 1030,
+        "rate_modifier": 0.7,
+        "iv_range": {
+          "min": 15,
+          "max": 30
+        }
+      },
+      "encounter_weight": 0.48,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85
+      },
+      "kd": {
+        "k": 34.41,
+        "d": 25.26,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "1326",
+      "price": {
+        "open": 62.7,
+        "high": 64.1,
+        "low": 61.5,
+        "close": 63.8,
+        "change_percent": 0.79,
+        "volume": 11550471,
+        "turnover_value": 730082604
+      },
+      "moving_averages": {
+        "ma5": 61.24,
+        "ma20": 60.34,
+        "ma60": 67.24,
+        "ma240": 55.93
+      },
+      "weather": [
+        "excited",
+        "tailwind"
+      ],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.9,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "gold",
+        "amount": 26
+      },
+      "valuation": {
+        "pe": 21.41,
+        "pb": 0.62,
+        "dividend_yield": 0.94,
+        "pe_tag": "fair",
+        "market_cap": 373943685366,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 638.0,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 0.77,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "hp": 1.05,
+        "atk": 1.05,
+        "matk": 1.05,
+        "def": 1.05,
+        "mdef": 1.05,
+        "spd": 1.05
+      },
+      "kd": {
+        "k": 83.71,
+        "d": 71.9,
+        "cross": null,
+        "shield": true
+      }
+    },
+    {
+      "symbol": "3661",
+      "price": {
+        "open": 3820,
+        "high": 3950,
+        "low": 3730,
+        "close": 3920,
+        "change_percent": 1.69,
+        "volume": 2138671,
+        "turnover_value": 8253889075
+      },
+      "moving_averages": {
+        "ma5": 3982.0,
+        "ma20": 4176.0,
+        "ma60": 3845.83,
+        "ma240": 3782.73
+      },
+      "weather": [],
+      "aura": {
+        "quadrant": "phantom_surge",
+        "volume_ratio": 0.52,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 43.39,
+        "pb": 5.31,
+        "dividend_yield": 0.83,
+        "pe_tag": "popular",
+        "market_cap": 338725882880,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 39200,
+        "rate_modifier": 1.0,
+        "iv_range": {
+          "min": 5,
+          "max": 25
+        }
+      },
+      "encounter_weight": 3.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.1,
+        "damage_taken": 1.0
+      },
+      "kd": {
+        "k": 25.22,
+        "d": 39.13,
+        "cross": null,
+        "shield": false
+      }
+    },
+    {
+      "symbol": "2368",
+      "price": {
+        "open": 625,
+        "high": 631,
+        "low": 599,
+        "close": 622,
+        "change_percent": -2.66,
+        "volume": 7523638,
+        "turnover_value": 4590020985
+      },
+      "moving_averages": {
+        "ma5": 612.6,
+        "ma20": 705.7,
+        "ma60": 928.27,
+        "ma240": 1009.51
+      },
+      "weather": [
+        "excited",
+        "depressed"
+      ],
+      "aura": {
+        "quadrant": "dormant",
+        "volume_ratio": 0.59,
+        "awakening_omen": false
+      },
+      "net_value_shield": {
+        "tier": "none",
+        "amount": 0
+      },
+      "valuation": {
+        "pe": 18.65,
+        "pb": 6.14,
+        "dividend_yield": 1.58,
+        "pe_tag": "fair",
+        "market_cap": 330030072584,
+        "as_of": "2026-12-30",
+        "dividend_year": 114,
+        "fiscal_period": "115/3"
+      },
+      "capture": {
+        "cost": 6220,
+        "rate_modifier": 1.3,
+        "iv_range": {
+          "min": 0,
+          "max": 15
+        }
+      },
+      "encounter_weight": 3.0,
+      "special_state": null,
+      "multipliers": {
+        "crit_rate": 0.25,
+        "damage_taken": 0.85,
+        "atk": 0.95,
+        "matk": 0.95,
+        "def": 0.95,
+        "mdef": 0.95,
+        "spd": 0.95
+      },
+      "kd": {
+        "k": 29.88,
+        "d": 29.17,
+        "cross": null,
+        "shield": true
+      }
+    }
+  ]
+}
