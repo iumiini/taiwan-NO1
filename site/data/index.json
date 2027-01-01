@@ -3,26 +3,26 @@
   "generation": 1,
   "season": "2027-S1",
   "market_date": "2026-12-31",
-  "generated_at": "2027-01-01T02:47:15+08:00",
+  "generated_at": "2027-01-02T02:54:20+08:00",
   "next_settlement_at": "2027-01-01T19:00:00+08:00",
   "files": {
     "species": {
       "path": "species.json",
-      "sha256": "6ada8f04ffb2fc130b4798226ee2046e5328306eb38a9b294ba3d7be747c7469",
+      "sha256": "c2e08cd9e71fd969ec336f7a355e26e07507256a65fa088ecc46c6474fba32b5",
       "bytes": 87681,
-      "updated_at": "2027-01-01T02:47:15.983792+08:00"
+      "updated_at": "2027-01-02T02:54:20.174133+08:00"
     },
     "daily": {
       "path": "daily/2026-12-31.json",
-      "sha256": "aca3107066e776af84c9858c9359dcf407c7679201d73da3a3c62a1416bb2b06",
+      "sha256": "361d0ab7414e2e32a537fe3b2d6627d1aefe9d578ed00cb99589bf086b304317",
       "bytes": 71287,
-      "updated_at": "2027-01-01T02:47:15.987070+08:00"
+      "updated_at": "2027-01-02T02:54:20.177517+08:00"
     },
     "balance": {
       "path": "balance.json",
       "sha256": "e9b08c7728ab5a79e5b44210afebea60224ef4c82a5874b1800baa18e54815bf",
       "bytes": 4493,
-      "updated_at": "2027-01-01T02:47:15.987498+08:00"
+      "updated_at": "2027-01-02T02:54:20.178066+08:00"
     }
   },
   "pipeline": {
@@ -35,7 +35,7 @@
       {
         "name": "twse-company-profile",
         "endpoint": "/opendata/t187ap03_L",
-        "record_count": 1102
+        "record_count": 1101
       },
       {
         "name": "twse-bwibbu-d",
@@ -55,7 +55,7 @@
       {
         "name": "twse-turnover",
         "endpoint": "/exchangeReport/FMSRFK_ALL",
-        "record_count": 38380
+        "record_count": 35489
       },
       {
         "name": "twse-fundamentals-cache",
